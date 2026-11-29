@@ -10,7 +10,7 @@
   "gyeongbuk": 735,
   "gyeonggi": 1292,
   "gyeongnam": 662,
-  "incheon": 350,
+  "incheon": 351,
   "jeju": 171,
   "jeonbuk": 670,
   "jeonnam": 1005,
@@ -20,6 +20,6 @@
   "ulsan": 216
  },
  "schema": 2,
- "total": 10450,
- "updated": "2026-11-28T21:40:28"
+ "total": 10451,
+ "updated": "2026-11-29T17:40:30"
 }
