@@ -163,7 +163,7 @@
    ]
   },
   "firstSeen": "2026-11-26T11:20",
-  "hash": "3ae259ded39ca6fa",
+  "hash": "32883d7ce3c243ca",
   "id": "MH_공공임대_21621",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21621",
@@ -193,26 +193,6 @@
    },
    {
     "address": "",
-    "count": 100,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 광산구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "광산구"
-   },
-   {
-    "address": "",
-    "count": 20,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 남구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "남구"
-   },
-   {
-    "address": "",
     "count": 20,
     "deposit_won": null,
     "name": "전남광주통합특별시 동구",
@@ -230,6 +210,26 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "서구"
+   },
+   {
+    "address": "",
+    "count": 20,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 남구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "남구"
+   },
+   {
+    "address": "",
+    "count": 100,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 광산구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "광산구"
    }
   ]
  },
@@ -341,7 +341,7 @@
    ]
   },
   "firstSeen": "2026-11-26T11:40",
-  "hash": "c2eb2aed8f68283a",
+  "hash": "ae742e42f48b75e7",
   "id": "MH_공공임대_21622",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21622",
@@ -353,72 +353,12 @@
   "sidos": [
    "전남"
   ],
-  "sigungu": "북구",
+  "sigungu": "남구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
   "totalUnits": 2700,
   "units": [
-   {
-    "address": "",
-    "count": 700,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 북구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "북구"
-   },
-   {
-    "address": "",
-    "count": 150,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 순천시",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "순천시"
-   },
-   {
-    "address": "",
-    "count": 500,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 광산구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "광산구"
-   },
-   {
-    "address": "",
-    "count": 90,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 동구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "동구"
-   },
-   {
-    "address": "",
-    "count": 170,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 서구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "서구"
-   },
-   {
-    "address": "",
-    "count": 150,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 무안군",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "무안군"
-   },
    {
     "address": "",
     "count": 180,
@@ -438,6 +378,66 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "목포시"
+   },
+   {
+    "address": "",
+    "count": 150,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 무안군",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "무안군"
+   },
+   {
+    "address": "",
+    "count": 170,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 서구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "서구"
+   },
+   {
+    "address": "",
+    "count": 90,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 동구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "동구"
+   },
+   {
+    "address": "",
+    "count": 500,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 광산구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "광산구"
+   },
+   {
+    "address": "",
+    "count": 150,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 순천시",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "순천시"
+   },
+   {
+    "address": "",
+    "count": 700,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 북구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "북구"
    },
    {
     "address": "",
@@ -931,7 +931,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:30",
-  "hash": "92fe27f49b69b844",
+  "hash": "a44be0d86cdd0d06",
   "id": "MH_공공임대_21604",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21604",
@@ -961,26 +961,6 @@
    },
    {
     "address": "",
-    "count": 30,
-    "deposit_won": null,
-    "name": "서울특별시 서초구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서초구"
-   },
-   {
-    "address": "",
-    "count": 10,
-    "deposit_won": null,
-    "name": "서울특별시 노원구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "노원구"
-   },
-   {
-    "address": "",
     "count": 50,
     "deposit_won": null,
     "name": "서울특별시 강서구",
@@ -993,11 +973,11 @@
     "address": "",
     "count": 20,
     "deposit_won": null,
-    "name": "서울특별시 성북구",
+    "name": "서울특별시 동대문구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "성북구"
+    "sigungu": "동대문구"
    },
    {
     "address": "",
@@ -1011,13 +991,13 @@
    },
    {
     "address": "",
-    "count": 25,
+    "count": 30,
     "deposit_won": null,
-    "name": "서울특별시 금천구",
+    "name": "서울특별시 서초구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "금천구"
+    "sigungu": "서초구"
    },
    {
     "address": "",
@@ -1033,11 +1013,31 @@
     "address": "",
     "count": 20,
     "deposit_won": null,
-    "name": "서울특별시 동대문구",
+    "name": "서울특별시 성북구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "동대문구"
+    "sigungu": "성북구"
+   },
+   {
+    "address": "",
+    "count": 25,
+    "deposit_won": null,
+    "name": "서울특별시 금천구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "금천구"
+   },
+   {
+    "address": "",
+    "count": 10,
+    "deposit_won": null,
+    "name": "서울특별시 노원구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "노원구"
    }
   ]
  },
@@ -1057,7 +1057,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:37",
-  "hash": "ce8a3a2682256876",
+  "hash": "edc63b93aeeb9ee8",
   "id": "MH_공공임대_21605",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21605",
@@ -1069,22 +1069,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "은평구",
+  "sigungu": "금천구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
   "totalUnits": 110,
   "units": [
-   {
-    "address": "",
-    "count": 90,
-    "deposit_won": null,
-    "name": "서울특별시 은평구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "은평구"
-   },
    {
     "address": "",
     "count": 10,
@@ -1104,6 +1094,16 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "강동구"
+   },
+   {
+    "address": "",
+    "count": 90,
+    "deposit_won": null,
+    "name": "서울특별시 은평구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "은평구"
    }
   ]
  },
@@ -2043,7 +2043,7 @@
    ]
   },
   "firstSeen": "2026-11-19T14:30",
-  "hash": "2c27edcf28e52a05",
+  "hash": "a574c86af1356632",
   "id": "MH_공공임대_21589",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21589",
@@ -2055,7 +2055,7 @@
   "sidos": [
    "경기"
   ],
-  "sigungu": "파주시",
+  "sigungu": "",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅱ(전세형) 예비입주자 모집 공고",
@@ -2063,33 +2063,13 @@
   "units": [
    {
     "address": "",
-    "count": 5,
+    "count": 12,
     "deposit_won": null,
-    "name": "경기도 파주시",
+    "name": "경기도",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": "파주시"
-   },
-   {
-    "address": "",
-    "count": 30,
-    "deposit_won": null,
-    "name": "경기도 김포시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "김포시"
-   },
-   {
-    "address": "",
-    "count": 4,
-    "deposit_won": null,
-    "name": "경기도 의정부시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "의정부시"
+    "sigungu": ""
    },
    {
     "address": "",
@@ -2113,13 +2093,33 @@
    },
    {
     "address": "",
-    "count": 12,
+    "count": 5,
     "deposit_won": null,
-    "name": "경기도",
+    "name": "경기도 파주시",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": ""
+    "sigungu": "파주시"
+   },
+   {
+    "address": "",
+    "count": 4,
+    "deposit_won": null,
+    "name": "경기도 의정부시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "의정부시"
+   },
+   {
+    "address": "",
+    "count": 30,
+    "deposit_won": null,
+    "name": "경기도 김포시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "김포시"
    }
   ]
  },
@@ -2139,7 +2139,7 @@
    ]
   },
   "firstSeen": "2026-11-19T14:50",
-  "hash": "b6baa74f8991cb77",
+  "hash": "1ddf8474ecb8ea96",
   "id": "MH_공공임대_21590",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21590",
@@ -2151,7 +2151,7 @@
   "sidos": [
    "경기"
   ],
-  "sigungu": "남양주시",
+  "sigungu": "가평군",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
@@ -2159,63 +2159,13 @@
   "units": [
    {
     "address": "",
-    "count": 6,
-    "deposit_won": null,
-    "name": "경기도 남양주시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "남양주시"
-   },
-   {
-    "address": "",
-    "count": 4,
-    "deposit_won": null,
-    "name": "경기도 양주시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "양주시"
-   },
-   {
-    "address": "",
-    "count": 13,
-    "deposit_won": null,
-    "name": "경기도 김포시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "김포시"
-   },
-   {
-    "address": "",
     "count": 1,
     "deposit_won": null,
-    "name": "경기도 구리시",
+    "name": "경기도 가평군",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": "구리시"
-   },
-   {
-    "address": "",
-    "count": 56,
-    "deposit_won": null,
-    "name": "경기도",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": ""
-   },
-   {
-    "address": "",
-    "count": 78,
-    "deposit_won": null,
-    "name": "경기도 파주시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "파주시"
+    "sigungu": "가평군"
    },
    {
     "address": "",
@@ -2229,13 +2179,63 @@
    },
    {
     "address": "",
-    "count": 1,
+    "count": 78,
     "deposit_won": null,
-    "name": "경기도 가평군",
+    "name": "경기도 파주시",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": "가평군"
+    "sigungu": "파주시"
+   },
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "경기도 구리시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "구리시"
+   },
+   {
+    "address": "",
+    "count": 13,
+    "deposit_won": null,
+    "name": "경기도 김포시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "김포시"
+   },
+   {
+    "address": "",
+    "count": 4,
+    "deposit_won": null,
+    "name": "경기도 양주시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "양주시"
+   },
+   {
+    "address": "",
+    "count": 6,
+    "deposit_won": null,
+    "name": "경기도 남양주시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "남양주시"
+   },
+   {
+    "address": "",
+    "count": 56,
+    "deposit_won": null,
+    "name": "경기도",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": ""
    }
   ]
  },
@@ -2331,7 +2331,7 @@
    ]
   },
   "firstSeen": "2026-11-19T17:40",
-  "hash": "345a13bec2d03db8",
+  "hash": "9838971c1afd53f1",
   "id": "MH_공공임대_21593",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21593",
@@ -2343,22 +2343,12 @@
   "sidos": [
    "대구"
   ],
-  "sigungu": "달서구",
+  "sigungu": "달성군",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
   "totalUnits": 40,
   "units": [
-   {
-    "address": "",
-    "count": 28,
-    "deposit_won": null,
-    "name": "대구광역시 달서구",
-    "rent_won": null,
-    "sido": "대구",
-    "sidoFull": "대구광역시",
-    "sigungu": "달서구"
-   },
    {
     "address": "",
     "count": 12,
@@ -2368,6 +2358,16 @@
     "sido": "대구",
     "sidoFull": "대구광역시",
     "sigungu": "달성군"
+   },
+   {
+    "address": "",
+    "count": 28,
+    "deposit_won": null,
+    "name": "대구광역시 달서구",
+    "rent_won": null,
+    "sido": "대구",
+    "sidoFull": "대구광역시",
+    "sigungu": "달서구"
    }
   ]
  },
@@ -2777,7 +2777,7 @@
    ]
   },
   "firstSeen": "2026-11-24T11:10",
-  "hash": "7ce9e9fac06cca35",
+  "hash": "cb1e1b35378a5f0b",
   "id": "MH_공공임대_21601",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21601",
@@ -2789,7 +2789,7 @@
   "sidos": [
    "경기"
   ],
-  "sigungu": "파주시",
+  "sigungu": "",
   "source": "myhome_rent",
   "status": "정정공고",
   "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
@@ -2797,13 +2797,13 @@
   "units": [
    {
     "address": "",
-    "count": 78,
+    "count": 56,
     "deposit_won": null,
-    "name": "경기도 파주시",
+    "name": "경기도",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": "파주시"
+    "sigungu": ""
    },
    {
     "address": "",
@@ -2817,33 +2817,13 @@
    },
    {
     "address": "",
-    "count": 3,
+    "count": 8,
     "deposit_won": null,
-    "name": "경기도 양주시",
+    "name": "경기도 의정부시",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": "양주시"
-   },
-   {
-    "address": "",
-    "count": 6,
-    "deposit_won": null,
-    "name": "경기도 남양주시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "남양주시"
-   },
-   {
-    "address": "",
-    "count": 13,
-    "deposit_won": null,
-    "name": "경기도 김포시",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "김포시"
+    "sigungu": "의정부시"
    },
    {
     "address": "",
@@ -2857,23 +2837,43 @@
    },
    {
     "address": "",
-    "count": 56,
+    "count": 13,
     "deposit_won": null,
-    "name": "경기도",
+    "name": "경기도 김포시",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": ""
+    "sigungu": "김포시"
    },
    {
     "address": "",
-    "count": 8,
+    "count": 6,
     "deposit_won": null,
-    "name": "경기도 의정부시",
+    "name": "경기도 남양주시",
     "rent_won": null,
     "sido": "경기",
     "sidoFull": "경기도",
-    "sigungu": "의정부시"
+    "sigungu": "남양주시"
+   },
+   {
+    "address": "",
+    "count": 78,
+    "deposit_won": null,
+    "name": "경기도 파주시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "파주시"
+   },
+   {
+    "address": "",
+    "count": 3,
+    "deposit_won": null,
+    "name": "경기도 양주시",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "양주시"
    }
   ]
  },
@@ -3068,7 +3068,7 @@
   ]
  },
  {
-  "address": "경기도 수원시 권선구 당수1로 15 ",
+  "address": "경기도 수원시 권선구 당수로130번길 13 ",
   "agency": "LH",
   "category": "행복주택",
   "dates": {
@@ -3083,10 +3083,10 @@
    ]
   },
   "firstSeen": "2026-11-19T13:40",
-  "hash": "18bf3bb293833399",
+  "hash": "a8e85e3be5d4d5aa",
   "id": "MH_공공임대_21587",
   "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21587&houseSn=2",
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21587&houseSn=1",
    "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021108&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
   },
   "maxGapManwon": null,
@@ -3102,21 +3102,21 @@
   "totalUnits": 174,
   "units": [
    {
-    "address": "경기도 수원시 권선구 당수1로 15 ",
-    "count": 85,
-    "deposit_won": 23120000,
-    "name": "수원당수 2단지(A-2BL)",
-    "rent_won": 102110,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "수원시 권선구"
-   },
-   {
     "address": "경기도 수원시 권선구 당수로130번길 13 ",
     "count": 89,
     "deposit_won": 23460000,
     "name": "수원당수 1단지(A-1BL)",
     "rent_won": 103610,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "수원시 권선구"
+   },
+   {
+    "address": "경기도 수원시 권선구 당수1로 15 ",
+    "count": 85,
+    "deposit_won": 23120000,
+    "name": "수원당수 2단지(A-2BL)",
+    "rent_won": 102110,
     "sido": "경기",
     "sidoFull": "경기도",
     "sigungu": "수원시 권선구"
@@ -3589,7 +3589,7 @@
    ]
   },
   "firstSeen": "2026-11-16T13:50",
-  "hash": "c4a9193761c096d7",
+  "hash": "2619cdde4c7175e3",
   "id": "MH_공공임대_21536",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21536&houseSn=6",
@@ -3628,6 +3628,16 @@
     "sigungu": "음성군"
    },
    {
+    "address": "충청북도 음성군 맹동면 이수로 31 ",
+    "count": 300,
+    "deposit_won": 8798000,
+    "name": "충북혁신1",
+    "rent_won": 157920,
+    "sido": "충북",
+    "sidoFull": "충청북도",
+    "sigungu": "음성군"
+   },
+   {
     "address": "충청북도 음성군 금왕읍 금석택지길 34 ",
     "count": 40,
     "deposit_won": 7114000,
@@ -3653,16 +3663,6 @@
     "deposit_won": 10818000,
     "name": "음성삼성",
     "rent_won": 93490,
-    "sido": "충북",
-    "sidoFull": "충청북도",
-    "sigungu": "음성군"
-   },
-   {
-    "address": "충청북도 음성군 맹동면 이수로 31 ",
-    "count": 300,
-    "deposit_won": 8798000,
-    "name": "충북혁신1",
-    "rent_won": 157920,
     "sido": "충북",
     "sidoFull": "충청북도",
     "sigungu": "음성군"
