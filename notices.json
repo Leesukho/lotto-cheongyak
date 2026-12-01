@@ -1,5 +1,51 @@
 [
  {
+  "address": "울산광역시 울주군 범서읍 굴화리 14-3 ",
+  "agency": "LH",
+  "category": "공공분양",
+  "dates": {
+   "announce": "2026-12-01",
+   "applyEnd": "2026-12-16",
+   "applyStart": "2026-12-15",
+   "winner": "2026-12-22"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-01T14:30",
+  "hash": "2675884b02484a03",
+  "id": "MH_공공분양_1527",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1527&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061223&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  "maxGapManwon": null,
+  "sido": "울산",
+  "sidoFull": "울산광역시",
+  "sidos": [
+   "울산"
+  ],
+  "sigungu": "울주군",
+  "source": "myhome_sale",
+  "status": "일반공고",
+  "title": "울산태화강변 A-2BL 공공분양주택 잔여세대 추가 입주자모집공고",
+  "totalUnits": 23,
+  "units": [
+   {
+    "address": "울산광역시 울주군 범서읍 굴화리 14-3 ",
+    "count": 23,
+    "deposit_won": null,
+    "name": "울산태화강변지구 A-2블록",
+    "rent_won": null,
+    "sido": "울산",
+    "sidoFull": "울산광역시",
+    "sigungu": "울주군"
+   }
+  ]
+ },
+ {
   "address": "강원특별자치도 속초시 먹거리길 17 ",
   "agency": "LH",
   "category": "영구임대",
