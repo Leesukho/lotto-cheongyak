@@ -1,5 +1,51 @@
 [
  {
+  "address": "경상남도 남해군 창선면 창선로 54 ",
+  "agency": "LH",
+  "category": "영구임대",
+  "dates": {
+   "announce": "2026-12-02",
+   "applyEnd": "2026-12-16",
+   "applyStart": "2026-12-16",
+   "winner": "2027-03-16"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-02T13:20",
+  "hash": "708160e5b11a102c",
+  "id": "MH_공공임대_21630",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21630&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+  },
+  "maxGapManwon": null,
+  "sido": "경남",
+  "sidoFull": "경상남도",
+  "sidos": [
+   "경남"
+  ],
+  "sigungu": "남해군",
+  "source": "myhome_rent",
+  "status": "일반공고",
+  "title": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
+  "totalUnits": 5,
+  "units": [
+   {
+    "address": "경상남도 남해군 창선면 창선로 54 ",
+    "count": 5,
+    "deposit_won": 2395000,
+    "name": "남해 창선",
+    "rent_won": 47630,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "남해군"
+   }
+  ]
+ },
+ {
   "address": "울산광역시 울주군 범서읍 굴화리 14-3 ",
   "agency": "LH",
   "category": "공공분양",
@@ -443,7 +489,7 @@
    ]
   },
   "firstSeen": "2026-11-26T11:40",
-  "hash": "bceb87735d4f0eda",
+  "hash": "465e782b7ff6c5ad",
   "id": "MH_공공임대_21622",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21622",
@@ -455,22 +501,12 @@
   "sidos": [
    "전남"
   ],
-  "sigungu": "목포시",
+  "sigungu": "남구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
   "totalUnits": 2700,
   "units": [
-   {
-    "address": "",
-    "count": 400,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 목포시",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "목포시"
-   },
    {
     "address": "",
     "count": 180,
@@ -550,6 +586,16 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "나주시"
+   },
+   {
+    "address": "",
+    "count": 400,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 목포시",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "목포시"
    },
    {
     "address": "",
@@ -6626,7 +6672,7 @@
    ]
   },
   "firstSeen": "2026-11-18T17:30",
-  "hash": "7f3fd024b49355d1",
+  "hash": "30d12d5578abe97f",
   "id": "MH_공공임대_21585",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21585&houseSn=1",
@@ -6675,16 +6721,6 @@
     "sigungu": "천안시 서북구"
    },
    {
-    "address": "충청남도 천안시 동남구 병천면 충절로 1890 ",
-    "count": 50,
-    "deposit_won": 16400000,
-    "name": "천안병천중앙",
-    "rent_won": 92080,
-    "sido": "충남",
-    "sidoFull": "충청남도",
-    "sigungu": "천안시 동남구"
-   },
-   {
     "address": "충청남도 천안시 서북구 성거읍 망향로 811 ",
     "count": 4,
     "deposit_won": 6220000,
@@ -6700,6 +6736,16 @@
     "deposit_won": 19691000,
     "name": "천안병천레이크팰리스",
     "rent_won": 109390,
+    "sido": "충남",
+    "sidoFull": "충청남도",
+    "sigungu": "천안시 동남구"
+   },
+   {
+    "address": "충청남도 천안시 동남구 병천면 충절로 1890 ",
+    "count": 50,
+    "deposit_won": 16400000,
+    "name": "천안병천중앙",
+    "rent_won": 92080,
     "sido": "충남",
     "sidoFull": "충청남도",
     "sigungu": "천안시 동남구"

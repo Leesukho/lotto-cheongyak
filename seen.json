@@ -1466,7 +1466,7 @@
  },
  "MH_공공임대_21585": {
   "firstSeen": "2026-11-18T17:30",
-  "hash": "7f3fd024b49355d1",
+  "hash": "30d12d5578abe97f",
   "rawHash": null
  },
  "MH_공공임대_21586": {
@@ -1621,7 +1621,7 @@
  },
  "MH_공공임대_21622": {
   "firstSeen": "2026-11-26T11:40",
-  "hash": "bceb87735d4f0eda",
+  "hash": "465e782b7ff6c5ad",
   "rawHash": null
  },
  "MH_공공임대_21623": {
@@ -1657,6 +1657,11 @@
  "MH_공공임대_21629": {
   "firstSeen": "2026-12-01T11:20",
   "hash": "8024cd3319b4d815",
+  "rawHash": null
+ },
+ "MH_공공임대_21630": {
+  "firstSeen": "2026-12-02T13:20",
+  "hash": "708160e5b11a102c",
   "rawHash": null
  }
 }
