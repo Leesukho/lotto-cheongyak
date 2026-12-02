@@ -46,6 +46,264 @@
   ]
  },
  {
+  "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+  "agency": "시흥도시공사",
+  "category": "불법행위 재공급",
+  "dates": {
+   "announce": "2026-12-02",
+   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-07",
+   "winner": "2026-12-10"
+  },
+  "eligibility": {
+   "summary": [
+    "계약취소주택: 해당 시·군 거주 무주택세대주(일반분) · 청약통장 불필요 · 재당첨제한은 원 주택 기준",
+    "⚠️ 특별공급 전용 1세대: 원 특별공급(신혼부부·생애최초·다자녀·신생아 등) 자격 필요"
+   ]
+  },
+  "firstSeen": "2026-12-03T01:00",
+  "hash": "a0eb8d8bc1c67115",
+  "id": "AH_2026930049_2026930049",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930049&pblancNo=2026930049&atchmnflSeqNo=2028126&atchmnflSn=3"
+  },
+  "maxGapManwon": 13800,
+  "rawHash": "cddd41faaa59befa",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "시흥시",
+  "source": "applyhome",
+  "status": "",
+  "title": "e편한세상 시흥장현 퍼스트베뉴",
+  "totalUnits": 1,
+  "units": [
+   {
+    "area_m2": 84.9903,
+    "count_general": 0,
+    "count_special": 1,
+    "gap_manwon": 13800,
+    "market_basis": "시흥시 신축 유사평형",
+    "market_count": 619,
+    "market_manwon": 59500,
+    "name": "084.9903C",
+    "price_manwon": 45700
+   }
+  ]
+ },
+ {
+  "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+  "agency": "케이비부동산신탁(주)",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-02",
+   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-07",
+   "winner": "2026-12-10"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-03T01:00",
+  "hash": "5e658417a2fbb406",
+  "id": "AH_2026910313_2026910313",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1"
+  },
+  "maxGapManwon": null,
+  "rawHash": "81924d1adec3ca1e",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "화성특례시",
+  "source": "applyhome",
+  "status": "",
+  "title": "아크메르 동탄 99",
+  "totalUnits": 371,
+  "units": [
+   {
+    "area_m2": 84.9916,
+    "count_general": 289,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "084.9916A",
+    "price_manwon": 171420
+   },
+   {
+    "area_m2": 99.9965,
+    "count_general": 76,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "099.9965A",
+    "price_manwon": 191440
+   },
+   {
+    "area_m2": 148.9945,
+    "count_general": 1,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "148.9945E",
+    "price_manwon": 316460
+   },
+   {
+    "area_m2": 158.9937,
+    "count_general": 1,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "158.9937D",
+    "price_manwon": 337600
+   },
+   {
+    "area_m2": 162.9999,
+    "count_general": 4,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "162.9999C",
+    "price_manwon": 347450
+   }
+  ]
+ },
+ {
+  "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+  "agency": "케이비부동산신탁(주)",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-02",
+   "applyEnd": "2026-12-07",
+   "applyStart": "2026-12-07",
+   "winner": "2026-12-10"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-03T01:00",
+  "hash": "eb2a3fab1fd8919f",
+  "id": "AH_2026910312_2026910312",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2"
+  },
+  "maxGapManwon": null,
+  "rawHash": "fb7819461a86e6e6",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "화성특례시",
+  "source": "applyhome",
+  "status": "",
+  "title": "아크메르 동탄 95",
+  "totalUnits": 182,
+  "units": [
+   {
+    "area_m2": 84.997,
+    "count_general": 110,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "084.9970C",
+    "price_manwon": 171210
+   },
+   {
+    "area_m2": 84.9998,
+    "count_general": 68,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "084.9998F",
+    "price_manwon": 171530
+   },
+   {
+    "area_m2": 184.9968,
+    "count_general": 2,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "184.9968B",
+    "price_manwon": 391150
+   },
+   {
+    "area_m2": 188.9949,
+    "count_general": 2,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "188.9949A",
+    "price_manwon": 401320
+   }
+  ]
+ },
+ {
+  "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+  "agency": "신영부동산신탁 주식회사",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-02",
+   "applyEnd": "2026-12-08",
+   "applyStart": "2026-12-08",
+   "winner": "2026-12-11"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-03T01:00",
+  "hash": "33b5996fdb58dd69",
+  "id": "AH_2026910308_2026910308",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910308&pblancNo=2026910308&atchmnflSeqNo=2043097&atchmnflSn=1"
+  },
+  "maxGapManwon": -3900,
+  "rawHash": "8872b7f1fb4f8d67",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "화성시",
+  "source": "applyhome",
+  "status": "",
+  "title": "화성 향남 롯데캐슬 시그니처",
+  "totalUnits": 37,
+  "units": [
+   {
+    "area_m2": 84.4447,
+    "count_general": 37,
+    "count_special": 0,
+    "gap_manwon": -3900,
+    "market_basis": "만세구 신축 유사평형",
+    "market_count": 133,
+    "market_manwon": 50000,
+    "name": "084.4447D",
+    "price_manwon": 53900
+   }
+  ]
+ },
+ {
   "address": "울산광역시 울주군 범서읍 굴화리 14-3 ",
   "agency": "LH",
   "category": "공공분양",
