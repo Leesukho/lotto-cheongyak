@@ -224,6 +224,118 @@
   ]
  },
  {
+  "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
+  "agency": "(주)반도건설",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-04",
+   "applyEnd": "2026-12-09",
+   "applyStart": "2026-12-09",
+   "winner": "2026-12-14"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-05T01:01",
+  "hash": "3fb260105353e7fe",
+  "id": "AH_2026910310_2026910310",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910310&pblancNo=2026910310&atchmnflSeqNo=2043036&atchmnflSn=3"
+  },
+  "maxGapManwon": -18350,
+  "rawHash": "834dc685ba41ef3e",
+  "sido": "인천",
+  "sidoFull": "인천광역시",
+  "sigungu": "계양구",
+  "source": "applyhome",
+  "status": "",
+  "title": "계양신도시 카이브 유보라(AC3BL)",
+  "totalUnits": 190,
+  "units": [
+   {
+    "area_m2": 84.3473,
+    "count_general": 170,
+    "count_special": 0,
+    "gap_manwon": -19100,
+    "market_basis": "계양구 신축 유사평형",
+    "market_count": 22,
+    "market_manwon": 63500,
+    "name": "084.3473A",
+    "price_manwon": 82600
+   },
+   {
+    "area_m2": 84.9714,
+    "count_general": 20,
+    "count_special": 0,
+    "gap_manwon": -18350,
+    "market_basis": "계양구 신축 유사평형",
+    "market_count": 22,
+    "market_manwon": 63500,
+    "name": "084.9714E",
+    "price_manwon": 81850
+   }
+  ]
+ },
+ {
+  "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+  "agency": "(주)반도건설",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-04",
+   "applyEnd": "2026-12-09",
+   "applyStart": "2026-12-09",
+   "winner": "2026-12-14"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-05T01:01",
+  "hash": "0e547e1e5adebe90",
+  "id": "AH_2026910309_2026910309",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910309&pblancNo=2026910309&atchmnflSeqNo=2043047&atchmnflSn=3"
+  },
+  "maxGapManwon": -17950,
+  "rawHash": "826944411a9ef14e",
+  "sido": "인천",
+  "sidoFull": "인천광역시",
+  "sigungu": "계양구",
+  "source": "applyhome",
+  "status": "",
+  "title": "계양신도시 카이브 유보라(AC4BL)",
+  "totalUnits": 176,
+  "units": [
+   {
+    "area_m2": 84.3473,
+    "count_general": 157,
+    "count_special": 0,
+    "gap_manwon": -18700,
+    "market_basis": "계양구 신축 유사평형",
+    "market_count": 22,
+    "market_manwon": 63500,
+    "name": "084.3473A",
+    "price_manwon": 82200
+   },
+   {
+    "area_m2": 84.9714,
+    "count_general": 19,
+    "count_special": 0,
+    "gap_manwon": -17950,
+    "market_basis": "계양구 신축 유사평형",
+    "market_count": 22,
+    "market_manwon": 63500,
+    "name": "084.9714E",
+    "price_manwon": 81450
+   }
+  ]
+ },
+ {
   "address": "경상북도 구미시 검성로 115 ",
   "agency": "LH",
   "category": "영구임대",
