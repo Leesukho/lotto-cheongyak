@@ -1,6 +1,6 @@
 {
  "files": {
-  "busan": 363,
+  "busan": 362,
   "chungbuk": 517,
   "chungnam": 716,
   "daegu": 288,
@@ -8,7 +8,7 @@
   "gangwon": 536,
   "gwangju": 996,
   "gyeongbuk": 732,
-  "gyeonggi": 1293,
+  "gyeonggi": 1295,
   "gyeongnam": 663,
   "incheon": 351,
   "jeju": 171,
@@ -20,6 +20,6 @@
   "ulsan": 215
  },
  "schema": 2,
- "total": 10444,
- "updated": "2026-12-03T22:01:00"
+ "total": 10445,
+ "updated": "2026-12-04T18:10:29"
 }
