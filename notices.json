@@ -107,7 +107,7 @@
    ]
   },
   "firstSeen": "2026-12-04T14:00",
-  "hash": "1aff7476810cd753",
+  "hash": "04e38ac537be5794",
   "id": "MH_공공임대_21640",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21640",
@@ -157,16 +157,6 @@
    },
    {
     "address": "",
-    "count": 15,
-    "deposit_won": null,
-    "name": "경기도",
-    "rent_won": null,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": ""
-   },
-   {
-    "address": "",
     "count": 145,
     "deposit_won": null,
     "name": "경기도 시흥시",
@@ -174,6 +164,62 @@
     "sido": "경기",
     "sidoFull": "경기도",
     "sigungu": "시흥시"
+   },
+   {
+    "address": "",
+    "count": 15,
+    "deposit_won": null,
+    "name": "경기도",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": ""
+   }
+  ]
+ },
+ {
+  "address": "경기도 하남시 덕풍동로 90 ",
+  "agency": "LH",
+  "category": "국민임대",
+  "dates": {
+   "announce": "2026-12-04",
+   "applyEnd": "2026-12-16",
+   "applyStart": "2026-12-15",
+   "winner": "2027-05-07"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-04T14:30",
+  "hash": "14a83778242a203b",
+  "id": "MH_공공임대_21641",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21641&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+  },
+  "maxGapManwon": null,
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sidos": [
+   "경기"
+  ],
+  "sigungu": "하남시",
+  "source": "myhome_rent",
+  "status": "일반공고",
+  "title": "하남풍산3단지 국민임대 예비입주자 모집",
+  "totalUnits": 20,
+  "units": [
+   {
+    "address": "경기도 하남시 덕풍동로 90 ",
+    "count": 20,
+    "deposit_won": 25688000,
+    "name": "하남풍산3",
+    "rent_won": 219760,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "하남시"
    }
   ]
  },
@@ -627,7 +673,7 @@
    ]
   },
   "firstSeen": "2026-12-04T11:20",
-  "hash": "756ca122f5a9b313",
+  "hash": "2be690374efbd86c",
   "id": "MH_공공임대_21634",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21634",
@@ -704,6 +750,16 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "동대문구"
+   },
+   {
+    "address": "",
+    "count": 8,
+    "deposit_won": null,
+    "name": "서울특별시 강남구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강남구"
    },
    {
     "address": "",
@@ -794,16 +850,6 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "강서구"
-   },
-   {
-    "address": "",
-    "count": 8,
-    "deposit_won": null,
-    "name": "서울특별시 강남구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "강남구"
    }
   ]
  },
@@ -823,7 +869,7 @@
    ]
   },
   "firstSeen": "2026-12-04T11:30",
-  "hash": "f1d504a636b15ac7",
+  "hash": "c5f756ce8201bc88",
   "id": "MH_공공임대_21637",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637",
@@ -835,22 +881,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "서대문구",
+  "sigungu": "송파구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
   "totalUnits": 193,
   "units": [
-   {
-    "address": "",
-    "count": 12,
-    "deposit_won": null,
-    "name": "서울특별시 서대문구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서대문구"
-   },
    {
     "address": "",
     "count": 5,
@@ -870,6 +906,16 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "강동구"
+   },
+   {
+    "address": "",
+    "count": 12,
+    "deposit_won": null,
+    "name": "서울특별시 서대문구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "서대문구"
    },
    {
     "address": "",
@@ -1613,7 +1659,7 @@
    ]
   },
   "firstSeen": "2026-11-26T11:20",
-  "hash": "b277b42299e51d49",
+  "hash": "5341e3aed5f9dfb0",
   "id": "MH_공공임대_21621",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21621",
@@ -1643,13 +1689,13 @@
    },
    {
     "address": "",
-    "count": 100,
+    "count": 20,
     "deposit_won": null,
-    "name": "전남광주통합특별시 광산구",
+    "name": "전남광주통합특별시 남구",
     "rent_won": null,
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
-    "sigungu": "광산구"
+    "sigungu": "남구"
    },
    {
     "address": "",
@@ -1663,6 +1709,16 @@
    },
    {
     "address": "",
+    "count": 100,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 광산구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "광산구"
+   },
+   {
+    "address": "",
     "count": 20,
     "deposit_won": null,
     "name": "전남광주통합특별시 동구",
@@ -1670,16 +1726,6 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "동구"
-   },
-   {
-    "address": "",
-    "count": 20,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 남구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "남구"
    }
   ]
  },
@@ -1791,7 +1837,7 @@
    ]
   },
   "firstSeen": "2026-11-26T11:40",
-  "hash": "6354985edbed9f10",
+  "hash": "645cdf873c56baf7",
   "id": "MH_공공임대_21622",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21622",
@@ -1831,6 +1877,56 @@
    },
    {
     "address": "",
+    "count": 170,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 서구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "서구"
+   },
+   {
+    "address": "",
+    "count": 150,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 무안군",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "무안군"
+   },
+   {
+    "address": "",
+    "count": 400,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 목포시",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "목포시"
+   },
+   {
+    "address": "",
+    "count": 180,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 남구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "남구"
+   },
+   {
+    "address": "",
+    "count": 90,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 동구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "동구"
+   },
+   {
+    "address": "",
     "count": 150,
     "deposit_won": null,
     "name": "전남광주통합특별시 순천시",
@@ -1858,56 +1954,6 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "나주시"
-   },
-   {
-    "address": "",
-    "count": 90,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 동구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "동구"
-   },
-   {
-    "address": "",
-    "count": 170,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 서구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "서구"
-   },
-   {
-    "address": "",
-    "count": 400,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 목포시",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "목포시"
-   },
-   {
-    "address": "",
-    "count": 180,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 남구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "남구"
-   },
-   {
-    "address": "",
-    "count": 150,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 무안군",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "무안군"
    }
   ]
  },
@@ -2381,7 +2427,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:30",
-  "hash": "b825b3e041fe8900",
+  "hash": "15284e4f8e57bc5b",
   "id": "MH_공공임대_21604",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21604",
@@ -2393,22 +2439,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "서대문구",
+  "sigungu": "서초구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
   "totalUnits": 215,
   "units": [
-   {
-    "address": "",
-    "count": 20,
-    "deposit_won": null,
-    "name": "서울특별시 서대문구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서대문구"
-   },
    {
     "address": "",
     "count": 30,
@@ -2453,11 +2489,11 @@
     "address": "",
     "count": 20,
     "deposit_won": null,
-    "name": "서울특별시 성북구",
+    "name": "서울특별시 서대문구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "성북구"
+    "sigungu": "서대문구"
    },
    {
     "address": "",
@@ -2488,6 +2524,16 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "금천구"
+   },
+   {
+    "address": "",
+    "count": 20,
+    "deposit_won": null,
+    "name": "서울특별시 성북구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "성북구"
    }
   ]
  },
@@ -2507,7 +2553,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:37",
-  "hash": "3a6580987d284e90",
+  "hash": "52266b15230a1747",
   "id": "MH_공공임대_21605",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21605",
@@ -2519,22 +2565,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "강동구",
+  "sigungu": "은평구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
   "totalUnits": 110,
   "units": [
-   {
-    "address": "",
-    "count": 10,
-    "deposit_won": null,
-    "name": "서울특별시 강동구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "강동구"
-   },
    {
     "address": "",
     "count": 90,
@@ -2544,6 +2580,16 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "은평구"
+   },
+   {
+    "address": "",
+    "count": 10,
+    "deposit_won": null,
+    "name": "서울특별시 강동구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강동구"
    },
    {
     "address": "",
@@ -3356,7 +3402,7 @@
   ]
  },
  {
-  "address": "전남광주통합특별시 북구 서림로 119-5 ",
+  "address": "전남광주통합특별시 북구 자동차로 11-9 ",
   "agency": "광주광역시도시공사",
   "category": "행복주택",
   "dates": {
@@ -3371,10 +3417,10 @@
    ]
   },
   "firstSeen": "2026-11-25T16:40",
-  "hash": "fb3bad7bfa6e89f7",
+  "hash": "704f659231d72d80",
   "id": "MH_공공임대_21616",
   "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21616&houseSn=1",
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21616&houseSn=2",
    "pdf": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=view&list_no=19542"
   },
   "maxGapManwon": null,
@@ -3390,20 +3436,20 @@
   "totalUnits": 12,
   "units": [
    {
-    "address": "전남광주통합특별시 북구 서림로 119-5 ",
-    "count": 1,
+    "address": "전남광주통합특별시 북구 자동차로 11-9 ",
+    "count": 11,
     "deposit_won": 16704000,
-    "name": "서림마을다사로움 1단지",
+    "name": "서림마을다사로움 2단지",
     "rent_won": 83500,
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "북구"
    },
    {
-    "address": "전남광주통합특별시 북구 자동차로 11-9 ",
-    "count": 11,
+    "address": "전남광주통합특별시 북구 서림로 119-5 ",
+    "count": 1,
     "deposit_won": 16704000,
-    "name": "서림마을다사로움 2단지",
+    "name": "서림마을다사로움 1단지",
     "rent_won": 83500,
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
