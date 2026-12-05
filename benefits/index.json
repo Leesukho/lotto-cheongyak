@@ -1,6 +1,6 @@
 {
  "files": {
-  "busan": 362,
+  "busan": 361,
   "chungbuk": 517,
   "chungnam": 716,
   "daegu": 288,
@@ -20,6 +20,6 @@
   "ulsan": 215
  },
  "schema": 2,
- "total": 10445,
- "updated": "2026-12-04T18:10:29"
+ "total": 10444,
+ "updated": "2026-12-05T14:10:29"
 }
