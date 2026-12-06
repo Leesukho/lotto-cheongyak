@@ -12870,52 +12870,6 @@
   ]
  },
  {
-  "address": "전남광주통합특별시 남구 서문대로809번길 22 ",
-  "agency": "광주광역시도시공사",
-  "category": "영구임대",
-  "dates": {
-   "announce": "2026-10-27",
-   "applyEnd": "2026-11-06",
-   "applyStart": "2026-11-03",
-   "winner": "2027-02-24"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-03T22:50",
-  "hash": "7dcd159d023b55ce",
-  "id": "MH_공공임대_21482",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21482&houseSn=1",
-   "pdf": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=view&list_no=19515"
-  },
-  "maxGapManwon": null,
-  "sido": "전남",
-  "sidoFull": "전남광주통합특별시",
-  "sidos": [
-   "전남"
-  ],
-  "sigungu": "남구",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "주월빛여울채 예비입주자 모집공고",
-  "totalUnits": 100,
-  "units": [
-   {
-    "address": "전남광주통합특별시 남구 서문대로809번길 22 ",
-    "count": 100,
-    "deposit_won": 2946000,
-    "name": "주월빛여울채",
-    "rent_won": 58600,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "남구"
-   }
-  ]
- },
- {
   "address": "경기도 화성시 동탄구 동탄영천로 108-21 ",
   "agency": "LH",
   "category": "행복주택",
