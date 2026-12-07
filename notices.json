@@ -422,6 +422,72 @@
   ]
  },
  {
+  "address": "경상북도 포항시 북구 우창동로 157 ",
+  "agency": "LH",
+  "category": "공공분양",
+  "dates": {
+   "announce": "2026-12-04",
+   "applyEnd": "2027-10-31",
+   "applyStart": "2027-01-07",
+   "winner": "2027-10-31"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-07T16:50",
+  "hash": "4854dc101bc0a25e",
+  "id": "MH_공공분양_1529",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1529&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  "maxGapManwon": null,
+  "sido": "경북",
+  "sidoFull": "경상북도",
+  "sidos": [
+   "경북"
+  ],
+  "sigungu": "포항시 북구",
+  "source": "myhome_sale",
+  "status": "일반공고",
+  "title": "포항권 미분양매입 잔여세대 선착순 일반매각 공고",
+  "totalUnits": 37,
+  "units": [
+   {
+    "address": "경상북도 포항시 북구 우창동로 157 ",
+    "count": 14,
+    "deposit_won": null,
+    "name": "포항 우현금호어울림",
+    "rent_won": null,
+    "sido": "경북",
+    "sidoFull": "경상북도",
+    "sigungu": "포항시 북구"
+   },
+   {
+    "address": "경상북도 포항시 남구 운하로 136 ",
+    "count": 12,
+    "deposit_won": null,
+    "name": "포항 세잔베르체",
+    "rent_won": null,
+    "sido": "경북",
+    "sidoFull": "경상북도",
+    "sigungu": "포항시 남구"
+   },
+   {
+    "address": "경상북도 포항시 남구 중앙로121번길 10 ",
+    "count": 11,
+    "deposit_won": null,
+    "name": "포항 보운메트로타워",
+    "rent_won": null,
+    "sido": "경북",
+    "sidoFull": "경상북도",
+    "sigungu": "포항시 남구"
+   }
+  ]
+ },
+ {
   "address": "경상북도 구미시 검성로 115 ",
   "agency": "LH",
   "category": "영구임대",
