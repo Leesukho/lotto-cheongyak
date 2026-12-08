@@ -46,6 +46,140 @@
   ]
  },
  {
+  "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+  "agency": "(주)청라스마트시티",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-08",
+   "applyEnd": "2026-12-14",
+   "applyStart": "2026-12-14",
+   "winner": "2026-12-17"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-09T01:00",
+  "hash": "4e271d3e7c9a2b4e",
+  "id": "AH_2026910321_2026910321",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910321&pblancNo=2026910321&atchmnflSeqNo=2050056&atchmnflSn=2"
+  },
+  "maxGapManwon": -12210,
+  "rawHash": "74d8aa7c9f358605",
+  "sido": "인천",
+  "sidoFull": "인천광역시",
+  "sigungu": "서해구",
+  "source": "applyhome",
+  "status": "",
+  "title": "청라 아크원 푸르지오",
+  "totalUnits": 324,
+  "units": [
+   {
+    "area_m2": 84.9443,
+    "count_general": 102,
+    "count_special": 0,
+    "gap_manwon": -16070,
+    "market_basis": "청라동 신축 유사평형",
+    "market_count": 85,
+    "market_manwon": 76000,
+    "name": "084.9443A",
+    "price_manwon": 92070
+   },
+   {
+    "area_m2": 84.921,
+    "count_general": 33,
+    "count_special": 0,
+    "gap_manwon": -13920,
+    "market_basis": "청라동 신축 유사평형",
+    "market_count": 85,
+    "market_manwon": 76000,
+    "name": "084.9210B",
+    "price_manwon": 89920
+   },
+   {
+    "area_m2": 84.8592,
+    "count_general": 59,
+    "count_special": 0,
+    "gap_manwon": -12210,
+    "market_basis": "청라동 신축 유사평형",
+    "market_count": 85,
+    "market_manwon": 76000,
+    "name": "084.8592C",
+    "price_manwon": 88210
+   },
+   {
+    "area_m2": 84.954,
+    "count_general": 77,
+    "count_special": 0,
+    "gap_manwon": -14350,
+    "market_basis": "청라동 신축 유사평형",
+    "market_count": 85,
+    "market_manwon": 76000,
+    "name": "084.9540D",
+    "price_manwon": 90350
+   },
+   {
+    "area_m2": 103.8518,
+    "count_general": 53,
+    "count_special": 0,
+    "gap_manwon": -39100,
+    "market_basis": "서해구 신축 유사평형",
+    "market_count": 9,
+    "market_manwon": 78000,
+    "name": "103.8518A",
+    "price_manwon": 117100
+   }
+  ]
+ },
+ {
+  "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+  "agency": "우미건설(주),지에스건설(주),이에스아이주식회사",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-08",
+   "applyEnd": "2026-12-14",
+   "applyStart": "2026-12-14",
+   "winner": "2026-12-17"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-09T01:00",
+  "hash": "a5a7c2c3719ab0a9",
+  "id": "AH_2026910320_2026910320",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910320&pblancNo=2026910320&atchmnflSeqNo=2049992&atchmnflSn=5"
+  },
+  "maxGapManwon": 5540,
+  "rawHash": "5b807d41ba7ecc85",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "평택시",
+  "source": "applyhome",
+  "status": "",
+  "title": "평택 고덕 우미 린 더 프리미어",
+  "totalUnits": 5,
+  "units": [
+   {
+    "area_m2": 111.5911,
+    "count_general": 5,
+    "count_special": 0,
+    "gap_manwon": 5540,
+    "market_basis": "평택시 신축 유사평형",
+    "market_count": 11,
+    "market_manwon": 72300,
+    "name": "111.5911A",
+    "price_manwon": 66760
+   }
+  ]
+ },
+ {
   "address": "경기도 부천시 소사구 양지로 151 ",
   "agency": "LH",
   "category": "행복주택",
