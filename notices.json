@@ -92,6 +92,84 @@
   ]
  },
  {
+  "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+  "agency": "마북동298의1번지일원가로주택정비사업조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-09",
+   "applyEnd": "2026-12-14",
+   "applyStart": "2026-12-14",
+   "winner": "2026-12-17"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-10T01:00",
+  "hash": "81e86ec9f9a103ed",
+  "id": "AH_2026910315_2026910315",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910315&pblancNo=2026910315&atchmnflSeqNo=2050159&atchmnflSn=2"
+  },
+  "maxGapManwon": 30190,
+  "rawHash": "3c8b5e5593009288",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "용인시",
+  "source": "applyhome",
+  "status": "",
+  "title": "중앙하이츠 구성 플랫폼시티",
+  "totalUnits": 21,
+  "units": [
+   {
+    "area_m2": 59.967,
+    "count_general": 1,
+    "count_special": 0,
+    "gap_manwon": -7730,
+    "market_basis": "마북동 신축 유사평형",
+    "market_count": 5,
+    "market_manwon": 50000,
+    "name": "059.9670A",
+    "price_manwon": 57730
+   },
+   {
+    "area_m2": 74.9857,
+    "count_general": 6,
+    "count_special": 0,
+    "gap_manwon": -11080,
+    "market_basis": "기흥구 신축 유사평형",
+    "market_count": 90,
+    "market_manwon": 64000,
+    "name": "074.9857 ",
+    "price_manwon": 75080
+   },
+   {
+    "area_m2": 79.978,
+    "count_general": 9,
+    "count_special": 0,
+    "gap_manwon": 3730,
+    "market_basis": "마북동 신축 유사평형",
+    "market_count": 3,
+    "market_manwon": 86000,
+    "name": "079.9780 ",
+    "price_manwon": 82270
+   },
+   {
+    "area_m2": 84.9932,
+    "count_general": 5,
+    "count_special": 0,
+    "gap_manwon": 30190,
+    "market_basis": "마북동 신축 유사평형",
+    "market_count": 6,
+    "market_manwon": 115400,
+    "name": "084.9932 ",
+    "price_manwon": 85210
+   }
+  ]
+ },
+ {
   "address": "강원특별자치도 동해시 동굴로 15 ",
   "agency": "LH",
   "category": "5·10년 공공임대",
