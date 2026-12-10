@@ -1,7 +1,7 @@
 {
- "lastPublished": "2026-12-10T17:40:30",
- "lastRun": "2026-12-10T17:40:30",
- "newNotices": 1,
+ "lastPublished": "2026-12-10T18:50:28",
+ "lastRun": "2026-12-10T18:50:28",
+ "newNotices": 0,
  "noticeCount": 254,
  "sources": {
   "applyhome": {
@@ -12,10 +12,10 @@
   },
   "myhome": {
    "count": 48,
-   "new": 1,
+   "new": 0,
    "ok": true,
    "skipped": false
   }
  },
- "topicMessages": 1
+ "topicMessages": 0
 }
