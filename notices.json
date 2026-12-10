@@ -483,6 +483,174 @@
   ]
  },
  {
+  "address": "강원특별자치도 춘천시 효자동 681-12 일원",
+  "agency": "(주)케이티에스테이트",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-10",
+   "applyEnd": "2026-12-15",
+   "applyStart": "2026-12-15",
+   "winner": "2026-12-18"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-11T01:00",
+  "hash": "b56cad9669bfd790",
+  "id": "AH_2026910319_2026910319",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910319&pblancNo=2026910319&atchmnflSeqNo=2048136&atchmnflSn=2"
+  },
+  "maxGapManwon": -5363,
+  "rawHash": "b6fc79dd601c03ff",
+  "sido": "강원",
+  "sidoFull": "강원특별자치도",
+  "sigungu": "춘천시",
+  "source": "applyhome",
+  "status": "",
+  "title": "남춘천 센트레빌",
+  "totalUnits": 119,
+  "units": [
+   {
+    "area_m2": 59.996,
+    "count_general": 27,
+    "count_special": 0,
+    "gap_manwon": -5363,
+    "market_basis": "춘천시 신축 유사평형",
+    "market_count": 50,
+    "market_manwon": 41150,
+    "name": "059.9960A",
+    "price_manwon": 46513
+   },
+   {
+    "area_m2": 84.9888,
+    "count_general": 64,
+    "count_special": 0,
+    "gap_manwon": -32986,
+    "market_basis": "효자동 신축 유사평형",
+    "market_count": 3,
+    "market_manwon": 29500,
+    "name": "084.9888A",
+    "price_manwon": 62486
+   },
+   {
+    "area_m2": 84.9928,
+    "count_general": 28,
+    "count_special": 0,
+    "gap_manwon": -33543,
+    "market_basis": "효자동 신축 유사평형",
+    "market_count": 3,
+    "market_manwon": 29500,
+    "name": "084.9928E",
+    "price_manwon": 63043
+   }
+  ]
+ },
+ {
+  "address": "부산광역시 연제구 연산동 418-8(외1필지)",
+  "agency": "연산동태광맨션가로주택정비사업조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-10",
+   "applyEnd": "2026-12-15",
+   "applyStart": "2026-12-15",
+   "winner": "2026-12-18"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-11T01:00",
+  "hash": "03647c6f19c41c5a",
+  "id": "AH_2026910316_2026910316",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910316&pblancNo=2026910316&atchmnflSeqNo=2048019&atchmnflSn=4"
+  },
+  "maxGapManwon": 14034,
+  "rawHash": "c563a0a7e295235c",
+  "sido": "부산",
+  "sidoFull": "부산광역시",
+  "sigungu": "연제구",
+  "source": "applyhome",
+  "status": "",
+  "title": "연산 센텀 월드메르디앙",
+  "totalUnits": 10,
+  "units": [
+   {
+    "area_m2": 59.6263,
+    "count_general": 10,
+    "count_special": 0,
+    "gap_manwon": 14034,
+    "market_basis": "연산동 신축 유사평형",
+    "market_count": 52,
+    "market_manwon": 56350,
+    "name": "059.6263 ",
+    "price_manwon": 42316
+   }
+  ]
+ },
+ {
+  "address": "서울특별시 구로구 오리로 1165",
+  "agency": "주식회사 이레에이치앤씨",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-10",
+   "applyEnd": "2026-12-15",
+   "applyStart": "2026-12-15",
+   "winner": "2026-12-18"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-11T01:00",
+  "hash": "3e962340e0724b6f",
+  "id": "AH_2026910314_2026910314",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910314&pblancNo=2026910314&atchmnflSeqNo=2050198&atchmnflSn=2"
+  },
+  "maxGapManwon": -24250,
+  "rawHash": "cc12eecdf1121cb6",
+  "sido": "서울",
+  "sidoFull": "서울특별시",
+  "sigungu": "구로구",
+  "source": "applyhome",
+  "status": "",
+  "title": "천왕역 모아엘가 트레뷰(12차)",
+  "totalUnits": 18,
+  "units": [
+   {
+    "area_m2": 84.5396,
+    "count_general": 12,
+    "count_special": 0,
+    "gap_manwon": -24250,
+    "market_basis": "구로구 신축 유사평형",
+    "market_count": 34,
+    "market_manwon": 83350,
+    "name": "084.5396A",
+    "price_manwon": 107600
+   },
+   {
+    "area_m2": 84.8949,
+    "count_general": 6,
+    "count_special": 0,
+    "gap_manwon": -25250,
+    "market_basis": "구로구 신축 유사평형",
+    "market_count": 34,
+    "market_manwon": 83350,
+    "name": "084.8949B",
+    "price_manwon": 108600
+   }
+  ]
+ },
+ {
   "address": "전북특별자치도 김제시 하동1길 127 ",
   "agency": "LH",
   "category": "국민임대",
