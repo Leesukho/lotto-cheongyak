@@ -46,6 +46,51 @@
   ]
  },
  {
+  "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+  "agency": "형곡3주공재건축정비사업조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-11",
+   "applyEnd": "2026-12-16",
+   "applyStart": "2026-12-16",
+   "winner": "2026-12-21"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-12T01:00",
+  "hash": "0befe5b556e33e53",
+  "id": "AH_2026910317_2026910317",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910317&pblancNo=2026910317&atchmnflSeqNo=2052007&atchmnflSn=3"
+  },
+  "maxGapManwon": -14200,
+  "rawHash": "257e5271ae5724fb",
+  "sido": "경북",
+  "sidoFull": "경상북도",
+  "sigungu": "구미시",
+  "source": "applyhome",
+  "status": "",
+  "title": "형곡 센트럴 아테라",
+  "totalUnits": 72,
+  "units": [
+   {
+    "area_m2": 59.9883,
+    "count_general": 72,
+    "count_special": 0,
+    "gap_manwon": -14200,
+    "market_basis": "구미시 신축 유사평형",
+    "market_count": 140,
+    "market_manwon": 24000,
+    "name": "059.9883A",
+    "price_manwon": 38200
+   }
+  ]
+ },
+ {
   "address": "",
   "agency": "LH",
   "category": "매입·전세임대",
