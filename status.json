@@ -1,6 +1,6 @@
 {
- "lastPublished": "2026-12-13T17:20:26",
- "lastRun": "2026-12-13T17:20:26",
+ "lastPublished": "2026-12-13T18:10:28",
+ "lastRun": "2026-12-13T18:10:28",
  "newNotices": 0,
  "noticeCount": 244,
  "sources": {
@@ -11,10 +11,9 @@
    "skipped": false
   },
   "myhome": {
-   "count": 42,
-   "new": 0,
-   "ok": true,
-   "skipped": false
+   "error": "<urlopen error timed out>",
+   "fails": 1,
+   "ok": false
   }
  },
  "topicMessages": 0
