@@ -1,5 +1,51 @@
 [
  {
+  "address": "전북특별자치도 전주시 완산구 덕적골2길 25 ",
+  "agency": "LH",
+  "category": "영구임대",
+  "dates": {
+   "announce": "2026-12-14",
+   "applyEnd": "2026-12-22",
+   "applyStart": "2026-12-22",
+   "winner": "2027-03-17"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-14T14:30",
+  "hash": "956aabefef99f7d7",
+  "id": "MH_공공임대_21666",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21666&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+  },
+  "maxGapManwon": null,
+  "sido": "전북",
+  "sidoFull": "전북특별자치도",
+  "sidos": [
+   "전북"
+  ],
+  "sigungu": "전주시 완산구",
+  "source": "myhome_rent",
+  "status": "일반공고",
+  "title": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
+  "totalUnits": 450,
+  "units": [
+   {
+    "address": "전북특별자치도 전주시 완산구 덕적골2길 25 ",
+    "count": 450,
+    "deposit_won": 2655000,
+    "name": "전주평화1",
+    "rent_won": 52790,
+    "sido": "전북",
+    "sidoFull": "전북특별자치도",
+    "sigungu": "전주시 완산구"
+   }
+  ]
+ },
+ {
   "address": "경기도 시흥시 거모동 1268 ",
   "agency": "LH",
   "category": "공공분양",
@@ -304,7 +350,7 @@
    ]
   },
   "firstSeen": "2026-12-10T14:30",
-  "hash": "c88a2bda73aeb3c3",
+  "hash": "7f0ea3e2cacf4e3e",
   "id": "MH_공공임대_21660",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21660",
@@ -345,6 +391,16 @@
    },
    {
     "address": "",
+    "count": 109,
+    "deposit_won": null,
+    "name": "대전광역시 서구",
+    "rent_won": null,
+    "sido": "대전",
+    "sidoFull": "대전광역시",
+    "sigungu": "서구"
+   },
+   {
+    "address": "",
     "count": 36,
     "deposit_won": null,
     "name": "대전광역시 중구",
@@ -362,16 +418,6 @@
     "sido": "대전",
     "sidoFull": "대전광역시",
     "sigungu": "대덕구"
-   },
-   {
-    "address": "",
-    "count": 109,
-    "deposit_won": null,
-    "name": "대전광역시 서구",
-    "rent_won": null,
-    "sido": "대전",
-    "sidoFull": "대전광역시",
-    "sigungu": "서구"
    },
    {
     "address": "",
@@ -2003,7 +2049,7 @@
    ]
   },
   "firstSeen": "2026-12-04T11:20",
-  "hash": "1348fe58702dd3c0",
+  "hash": "26135f6ab3e75957",
   "id": "MH_공공임대_21636",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21636",
@@ -2015,32 +2061,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "광진구",
+  "sigungu": "영등포구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
   "totalUnits": 46,
   "units": [
-   {
-    "address": "",
-    "count": 7,
-    "deposit_won": null,
-    "name": "서울특별시 광진구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "광진구"
-   },
-   {
-    "address": "",
-    "count": 1,
-    "deposit_won": null,
-    "name": "서울특별시 은평구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "은평구"
-   },
    {
     "address": "",
     "count": 1,
@@ -2050,26 +2076,6 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "영등포구"
-   },
-   {
-    "address": "",
-    "count": 14,
-    "deposit_won": null,
-    "name": "서울특별시 종로구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "종로구"
-   },
-   {
-    "address": "",
-    "count": 4,
-    "deposit_won": null,
-    "name": "서울특별시 서대문구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서대문구"
    },
    {
     "address": "",
@@ -2095,11 +2101,31 @@
     "address": "",
     "count": 1,
     "deposit_won": null,
+    "name": "서울특별시 은평구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "은평구"
+   },
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
     "name": "서울특별시 강서구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "강서구"
+   },
+   {
+    "address": "",
+    "count": 14,
+    "deposit_won": null,
+    "name": "서울특별시 종로구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "종로구"
    },
    {
     "address": "",
@@ -2110,6 +2136,26 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "강남구"
+   },
+   {
+    "address": "",
+    "count": 7,
+    "deposit_won": null,
+    "name": "서울특별시 광진구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "광진구"
+   },
+   {
+    "address": "",
+    "count": 4,
+    "deposit_won": null,
+    "name": "서울특별시 서대문구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "서대문구"
    }
   ]
  },
@@ -2129,7 +2175,7 @@
    ]
   },
   "firstSeen": "2026-12-04T11:20",
-  "hash": "8497579057c0a777",
+  "hash": "6f24ec96f2e90f50",
   "id": "MH_공공임대_21635",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21635",
@@ -2141,12 +2187,72 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "서대문구",
+  "sigungu": "종로구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
   "totalUnits": 83,
   "units": [
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "서울특별시 종로구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "종로구"
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "서울특별시 금천구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "금천구"
+   },
+   {
+    "address": "",
+    "count": 7,
+    "deposit_won": null,
+    "name": "서울특별시 성북구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "성북구"
+   },
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "서울특별시 서초구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "서초구"
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "서울특별시 동대문구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "동대문구"
+   },
+   {
+    "address": "",
+    "count": 9,
+    "deposit_won": null,
+    "name": "서울특별시 강북구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강북구"
+   },
    {
     "address": "",
     "count": 3,
@@ -2159,23 +2265,23 @@
    },
    {
     "address": "",
-    "count": 2,
+    "count": 3,
     "deposit_won": null,
-    "name": "서울특별시 광진구",
+    "name": "서울특별시 강서구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "광진구"
+    "sigungu": "강서구"
    },
    {
     "address": "",
-    "count": 9,
+    "count": 4,
     "deposit_won": null,
-    "name": "서울특별시 강북구",
+    "name": "서울특별시 은평구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "강북구"
+    "sigungu": "은평구"
    },
    {
     "address": "",
@@ -2219,33 +2325,13 @@
    },
    {
     "address": "",
-    "count": 4,
+    "count": 5,
     "deposit_won": null,
-    "name": "서울특별시 은평구",
+    "name": "서울특별시 노원구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "은평구"
-   },
-   {
-    "address": "",
-    "count": 3,
-    "deposit_won": null,
-    "name": "서울특별시 양천구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "양천구"
-   },
-   {
-    "address": "",
-    "count": 13,
-    "deposit_won": null,
-    "name": "서울특별시 중랑구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "중랑구"
+    "sigungu": "노원구"
    },
    {
     "address": "",
@@ -2259,73 +2345,33 @@
    },
    {
     "address": "",
-    "count": 5,
+    "count": 13,
     "deposit_won": null,
-    "name": "서울특별시 노원구",
+    "name": "서울특별시 중랑구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "노원구"
+    "sigungu": "중랑구"
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "서울특별시 광진구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "광진구"
    },
    {
     "address": "",
     "count": 3,
     "deposit_won": null,
-    "name": "서울특별시 강서구",
+    "name": "서울특별시 양천구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "강서구"
-   },
-   {
-    "address": "",
-    "count": 1,
-    "deposit_won": null,
-    "name": "서울특별시 종로구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "종로구"
-   },
-   {
-    "address": "",
-    "count": 2,
-    "deposit_won": null,
-    "name": "서울특별시 동대문구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "동대문구"
-   },
-   {
-    "address": "",
-    "count": 1,
-    "deposit_won": null,
-    "name": "서울특별시 서초구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서초구"
-   },
-   {
-    "address": "",
-    "count": 7,
-    "deposit_won": null,
-    "name": "서울특별시 성북구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "성북구"
-   },
-   {
-    "address": "",
-    "count": 2,
-    "deposit_won": null,
-    "name": "서울특별시 금천구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "금천구"
+    "sigungu": "양천구"
    }
   ]
  },
@@ -2345,7 +2391,7 @@
    ]
   },
   "firstSeen": "2026-12-04T11:20",
-  "hash": "62c4b608d13c09b9",
+  "hash": "d18b6e19d9b9193d",
   "id": "MH_공공임대_21634",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21634",
@@ -2357,7 +2403,7 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "성북구",
+  "sigungu": "도봉구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
@@ -2365,73 +2411,13 @@
   "units": [
    {
     "address": "",
-    "count": 8,
-    "deposit_won": null,
-    "name": "서울특별시 성북구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "성북구"
-   },
-   {
-    "address": "",
-    "count": 5,
-    "deposit_won": null,
-    "name": "서울특별시 강북구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "강북구"
-   },
-   {
-    "address": "",
     "count": 6,
     "deposit_won": null,
-    "name": "서울특별시 양천구",
+    "name": "서울특별시 도봉구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "양천구"
-   },
-   {
-    "address": "",
-    "count": 3,
-    "deposit_won": null,
-    "name": "서울특별시 서초구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서초구"
-   },
-   {
-    "address": "",
-    "count": 13,
-    "deposit_won": null,
-    "name": "서울특별시 중랑구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "중랑구"
-   },
-   {
-    "address": "",
-    "count": 5,
-    "deposit_won": null,
-    "name": "서울특별시 광진구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "광진구"
-   },
-   {
-    "address": "",
-    "count": 4,
-    "deposit_won": null,
-    "name": "서울특별시 노원구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "노원구"
+    "sigungu": "도봉구"
    },
    {
     "address": "",
@@ -2447,11 +2433,101 @@
     "address": "",
     "count": 6,
     "deposit_won": null,
-    "name": "서울특별시 도봉구",
+    "name": "서울특별시 양천구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "도봉구"
+    "sigungu": "양천구"
+   },
+   {
+    "address": "",
+    "count": 5,
+    "deposit_won": null,
+    "name": "서울특별시 광진구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "광진구"
+   },
+   {
+    "address": "",
+    "count": 5,
+    "deposit_won": null,
+    "name": "서울특별시 강북구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강북구"
+   },
+   {
+    "address": "",
+    "count": 8,
+    "deposit_won": null,
+    "name": "서울특별시 성북구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "성북구"
+   },
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "서울특별시 강서구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강서구"
+   },
+   {
+    "address": "",
+    "count": 4,
+    "deposit_won": null,
+    "name": "서울특별시 노원구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "노원구"
+   },
+   {
+    "address": "",
+    "count": 10,
+    "deposit_won": null,
+    "name": "서울특별시 동대문구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "동대문구"
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "서울특별시 동작구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "동작구"
+   },
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "서울특별시 송파구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "송파구"
+   },
+   {
+    "address": "",
+    "count": 13,
+    "deposit_won": null,
+    "name": "서울특별시 중랑구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "중랑구"
    },
    {
     "address": "",
@@ -2475,26 +2551,6 @@
    },
    {
     "address": "",
-    "count": 2,
-    "deposit_won": null,
-    "name": "서울특별시 동작구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "동작구"
-   },
-   {
-    "address": "",
-    "count": 10,
-    "deposit_won": null,
-    "name": "서울특별시 동대문구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "동대문구"
-   },
-   {
-    "address": "",
     "count": 8,
     "deposit_won": null,
     "name": "서울특별시 강남구",
@@ -2505,23 +2561,13 @@
    },
    {
     "address": "",
-    "count": 1,
+    "count": 3,
     "deposit_won": null,
-    "name": "서울특별시 강서구",
+    "name": "서울특별시 서초구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "강서구"
-   },
-   {
-    "address": "",
-    "count": 1,
-    "deposit_won": null,
-    "name": "서울특별시 송파구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "송파구"
+    "sigungu": "서초구"
    }
   ]
  },
@@ -2541,7 +2587,7 @@
    ]
   },
   "firstSeen": "2026-12-04T11:30",
-  "hash": "9535682f0ccf94ca",
+  "hash": "0c9591afe4bdb65d",
   "id": "MH_공공임대_21637",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637",
@@ -2553,52 +2599,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "영등포구",
+  "sigungu": "성동구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
   "totalUnits": 193,
   "units": [
-   {
-    "address": "",
-    "count": 5,
-    "deposit_won": null,
-    "name": "서울특별시 영등포구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "영등포구"
-   },
-   {
-    "address": "",
-    "count": 1,
-    "deposit_won": null,
-    "name": "서울특별시 서초구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "서초구"
-   },
-   {
-    "address": "",
-    "count": 63,
-    "deposit_won": null,
-    "name": "서울특별시 금천구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "금천구"
-   },
-   {
-    "address": "",
-    "count": 1,
-    "deposit_won": null,
-    "name": "서울특별시 강남구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "강남구"
-   },
    {
     "address": "",
     "count": 1,
@@ -2661,13 +2667,13 @@
    },
    {
     "address": "",
-    "count": 3,
+    "count": 1,
     "deposit_won": null,
-    "name": "서울특별시 중구",
+    "name": "서울특별시 서초구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "중구"
+    "sigungu": "서초구"
    },
    {
     "address": "",
@@ -2758,6 +2764,46 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "중랑구"
+   },
+   {
+    "address": "",
+    "count": 5,
+    "deposit_won": null,
+    "name": "서울특별시 영등포구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "영등포구"
+   },
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "서울특별시 강남구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강남구"
+   },
+   {
+    "address": "",
+    "count": 63,
+    "deposit_won": null,
+    "name": "서울특별시 금천구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "금천구"
+   },
+   {
+    "address": "",
+    "count": 3,
+    "deposit_won": null,
+    "name": "서울특별시 중구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "중구"
    }
   ]
  },
@@ -4271,7 +4317,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:30",
-  "hash": "61bb2bf46ccfa692",
+  "hash": "00c6afc3f8d7e80d",
   "id": "MH_공공임대_21604",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21604",
@@ -4283,32 +4329,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "동대문구",
+  "sigungu": "노원구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
   "totalUnits": 215,
   "units": [
-   {
-    "address": "",
-    "count": 20,
-    "deposit_won": null,
-    "name": "서울특별시 동대문구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "동대문구"
-   },
-   {
-    "address": "",
-    "count": 50,
-    "deposit_won": null,
-    "name": "서울특별시 강서구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "강서구"
-   },
    {
     "address": "",
     "count": 10,
@@ -4321,23 +4347,13 @@
    },
    {
     "address": "",
-    "count": 25,
+    "count": 30,
     "deposit_won": null,
-    "name": "서울특별시 금천구",
+    "name": "서울특별시 서초구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "금천구"
-   },
-   {
-    "address": "",
-    "count": 20,
-    "deposit_won": null,
-    "name": "서울특별시 성북구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "성북구"
+    "sigungu": "서초구"
    },
    {
     "address": "",
@@ -4351,13 +4367,23 @@
    },
    {
     "address": "",
-    "count": 30,
+    "count": 20,
     "deposit_won": null,
-    "name": "서울특별시 서초구",
+    "name": "서울특별시 성북구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "서초구"
+    "sigungu": "성북구"
+   },
+   {
+    "address": "",
+    "count": 50,
+    "deposit_won": null,
+    "name": "서울특별시 강서구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강서구"
    },
    {
     "address": "",
@@ -4378,6 +4404,26 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "강동구"
+   },
+   {
+    "address": "",
+    "count": 25,
+    "deposit_won": null,
+    "name": "서울특별시 금천구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "금천구"
+   },
+   {
+    "address": "",
+    "count": 20,
+    "deposit_won": null,
+    "name": "서울특별시 동대문구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "동대문구"
    }
   ]
  },
@@ -4397,7 +4443,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:37",
-  "hash": "edc63b93aeeb9ee8",
+  "hash": "52266b15230a1747",
   "id": "MH_공공임대_21605",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21605",
@@ -4409,7 +4455,7 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "금천구",
+  "sigungu": "은평구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
@@ -4417,13 +4463,13 @@
   "units": [
    {
     "address": "",
-    "count": 10,
+    "count": 90,
     "deposit_won": null,
-    "name": "서울특별시 금천구",
+    "name": "서울특별시 은평구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "금천구"
+    "sigungu": "은평구"
    },
    {
     "address": "",
@@ -4437,13 +4483,13 @@
    },
    {
     "address": "",
-    "count": 90,
+    "count": 10,
     "deposit_won": null,
-    "name": "서울특별시 은평구",
+    "name": "서울특별시 금천구",
     "rent_won": null,
     "sido": "서울",
     "sidoFull": "서울특별시",
-    "sigungu": "은평구"
+    "sigungu": "금천구"
    }
   ]
  },
