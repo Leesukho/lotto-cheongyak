@@ -8,18 +8,18 @@
   "gangwon": 535,
   "gwangju": 996,
   "gyeongbuk": 730,
-  "gyeonggi": 1280,
-  "gyeongnam": 661,
+  "gyeonggi": 1276,
+  "gyeongnam": 657,
   "incheon": 352,
   "jeju": 168,
   "jeonbuk": 668,
   "jeonnam": 1004,
-  "national": 1603,
+  "national": 1604,
   "sejong": 73,
   "seoul": 1107,
   "ulsan": 214
  },
  "schema": 2,
- "total": 10422,
- "updated": "2026-12-14T19:00:48"
+ "total": 10415,
+ "updated": "2026-12-15T15:10:31"
 }
