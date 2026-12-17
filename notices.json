@@ -264,6 +264,51 @@
   ]
  },
  {
+  "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+  "agency": "장림1구역주택재개발정비사업조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-17",
+   "applyEnd": "2026-12-22",
+   "applyStart": "2026-12-22",
+   "winner": "2026-12-28"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-18T01:00",
+  "hash": "3d0f9df495582fca",
+  "id": "AH_2026910324_2026910324",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910324&pblancNo=2026910324&atchmnflSeqNo=2059056&atchmnflSn=1"
+  },
+  "maxGapManwon": 7000,
+  "rawHash": "569b4338eabbfa30",
+  "sido": "부산",
+  "sidoFull": "부산광역시",
+  "sigungu": "사하구",
+  "source": "applyhome",
+  "status": "",
+  "title": "두산위브더제니스 센트럴 사하",
+  "totalUnits": 1,
+  "units": [
+   {
+    "area_m2": 84.9557,
+    "count_general": 1,
+    "count_special": 0,
+    "gap_manwon": 7000,
+    "market_basis": "동일단지",
+    "market_count": 4,
+    "market_manwon": 53000,
+    "name": "084.9557B",
+    "price_manwon": 46000
+   }
+  ]
+ },
+ {
   "address": "경상북도 김천시 물망골길 71 ",
   "agency": "LH",
   "category": "행복주택",
