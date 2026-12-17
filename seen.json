@@ -1651,12 +1651,12 @@
  },
  "MH_공공임대_21604": {
   "firstSeen": "2026-11-24T14:30",
-  "hash": "3a9bcd909f5ce9b9",
+  "hash": "8b998bf178538a8d",
   "rawHash": null
  },
  "MH_공공임대_21605": {
   "firstSeen": "2026-11-24T14:37",
-  "hash": "52266b15230a1747",
+  "hash": "9d47db40d1162106",
   "rawHash": null
  },
  "MH_공공임대_21606": {
@@ -1811,7 +1811,7 @@
  },
  "MH_공공임대_21640": {
   "firstSeen": "2026-12-04T14:00",
-  "hash": "df5b5059be151195",
+  "hash": "56f6c347f8771c4c",
   "rawHash": null
  },
  "MH_공공임대_21641": {
@@ -1871,7 +1871,7 @@
  },
  "MH_공공임대_21658": {
   "firstSeen": "2026-12-10T13:20",
-  "hash": "ed8b79e30781c769",
+  "hash": "b6e29719d1d8a941",
   "rawHash": null
  },
  "MH_공공임대_21659": {
@@ -1881,7 +1881,7 @@
  },
  "MH_공공임대_21660": {
   "firstSeen": "2026-12-10T14:30",
-  "hash": "b165fbdc9c36272c",
+  "hash": "083aab1ea50a4416",
   "rawHash": null
  },
  "MH_공공임대_21661": {
@@ -1921,7 +1921,7 @@
  },
  "MH_공공임대_21670": {
   "firstSeen": "2026-12-15T13:20",
-  "hash": "c8352086bc74be49",
+  "hash": "9854bc2620b050dc",
   "rawHash": null
  },
  "MH_공공임대_21671": {
@@ -1982,6 +1982,21 @@
  "MH_공공임대_21682": {
   "firstSeen": "2026-12-16T17:00",
   "hash": "76866ed7ff53ec5f",
+  "rawHash": null
+ },
+ "MH_공공임대_21683": {
+  "firstSeen": "2026-12-17T13:10",
+  "hash": "ae45a2a23ea3de66",
+  "rawHash": null
+ },
+ "MH_공공임대_21684": {
+  "firstSeen": "2026-12-17T13:10",
+  "hash": "1ab72e5443667229",
+  "rawHash": null
+ },
+ "MH_공공임대_21685": {
+  "firstSeen": "2026-12-17T13:10",
+  "hash": "b975dd74b570f41c",
   "rawHash": null
  }
 }
