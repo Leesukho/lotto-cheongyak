@@ -1,67 +1,57 @@
 [
  {
-  "address": "",
+  "address": "충청북도 충주시 창현로 1336 ",
   "agency": "LH",
-  "category": "매입·전세임대",
+  "category": "국민임대",
   "dates": {
-   "announce": "2026-12-17",
+   "announce": "2026-12-18",
    "applyEnd": "2026-12-30",
-   "applyStart": "2026-12-28",
-   "winner": "2027-03-19"
+   "applyStart": "2026-12-29",
+   "winner": "2027-02-26"
   },
   "eligibility": {
    "summary": [
     "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
    ]
   },
-  "firstSeen": "2026-12-17T13:10",
-  "hash": "e49081ea7f4b38b4",
-  "id": "MH_공공임대_21685",
+  "firstSeen": "2026-12-18T13:20",
+  "hash": "b3ca41083b07a8b4",
+  "id": "MH_공공임대_21687",
   "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21685",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21687&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
   },
   "maxGapManwon": null,
-  "sido": "경남",
-  "sidoFull": "경상남도",
+  "sido": "충북",
+  "sidoFull": "충청북도",
   "sidos": [
-   "경남"
+   "충북"
   ],
-  "sigungu": "김해시",
+  "sigungu": "충주시",
   "source": "myhome_rent",
   "status": "일반공고",
-  "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
-  "totalUnits": 44,
+  "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고(‘26.12.18)",
+  "totalUnits": 36,
   "units": [
    {
-    "address": "",
-    "count": 12,
-    "deposit_won": null,
-    "name": "경상남도 김해시",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "김해시"
+    "address": "충청북도 충주시 창현로 1336 ",
+    "count": 26,
+    "deposit_won": 2153000,
+    "name": "충주더푸른리버뷰",
+    "rent_won": 39230,
+    "sido": "충북",
+    "sidoFull": "충청북도",
+    "sigungu": "충주시"
    },
    {
-    "address": "",
-    "count": 15,
-    "deposit_won": null,
-    "name": "경상남도 진주시",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "진주시"
-   },
-   {
-    "address": "",
-    "count": 17,
-    "deposit_won": null,
-    "name": "경상남도",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": ""
+    "address": "충청북도 충주시 호암중앙2로 31 ",
+    "count": 10,
+    "deposit_won": 4718000,
+    "name": "충주호암부강",
+    "rent_won": 67410,
+    "sido": "충북",
+    "sidoFull": "충청북도",
+    "sigungu": "충주시"
    }
   ]
  },
@@ -81,7 +71,73 @@
    ]
   },
   "firstSeen": "2026-12-17T13:10",
-  "hash": "6d2ac8a7227b2244",
+  "hash": "a25278a260b71c36",
+  "id": "MH_공공임대_21685",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21685",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  "maxGapManwon": null,
+  "sido": "경남",
+  "sidoFull": "경상남도",
+  "sidos": [
+   "경남"
+  ],
+  "sigungu": "",
+  "source": "myhome_rent",
+  "status": "일반공고",
+  "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
+  "totalUnits": 44,
+  "units": [
+   {
+    "address": "",
+    "count": 17,
+    "deposit_won": null,
+    "name": "경상남도",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": ""
+   },
+   {
+    "address": "",
+    "count": 12,
+    "deposit_won": null,
+    "name": "경상남도 김해시",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "김해시"
+   },
+   {
+    "address": "",
+    "count": 15,
+    "deposit_won": null,
+    "name": "경상남도 진주시",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "진주시"
+   }
+  ]
+ },
+ {
+  "address": "",
+  "agency": "LH",
+  "category": "매입·전세임대",
+  "dates": {
+   "announce": "2026-12-17",
+   "applyEnd": "2026-12-30",
+   "applyStart": "2026-12-28",
+   "winner": "2027-03-19"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-17T13:10",
+  "hash": "97487e5c0048b769",
   "id": "MH_공공임대_21684",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21684",
@@ -93,12 +149,22 @@
   "sidos": [
    "경남"
   ],
-  "sigungu": "",
+  "sigungu": "양산시",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
   "totalUnits": 87,
   "units": [
+   {
+    "address": "",
+    "count": 5,
+    "deposit_won": null,
+    "name": "경상남도 양산시",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "양산시"
+   },
    {
     "address": "",
     "count": 25,
@@ -128,16 +194,6 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": "사천시"
-   },
-   {
-    "address": "",
-    "count": 5,
-    "deposit_won": null,
-    "name": "경상남도 양산시",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "양산시"
    },
    {
     "address": "",
@@ -5590,7 +5646,7 @@
    ]
   },
   "firstSeen": "2026-11-24T14:30",
-  "hash": "8b998bf178538a8d",
+  "hash": "f4ee95018053bd2b",
   "id": "MH_공공임대_21604",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21604",
@@ -5602,22 +5658,12 @@
   "sidos": [
    "서울"
   ],
-  "sigungu": "강동구",
+  "sigungu": "노원구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
   "totalUnits": 215,
   "units": [
-   {
-    "address": "",
-    "count": 20,
-    "deposit_won": null,
-    "name": "서울특별시 강동구",
-    "rent_won": null,
-    "sido": "서울",
-    "sidoFull": "서울특별시",
-    "sigungu": "강동구"
-   },
    {
     "address": "",
     "count": 10,
@@ -5687,6 +5733,16 @@
     "sido": "서울",
     "sidoFull": "서울특별시",
     "sigungu": "서초구"
+   },
+   {
+    "address": "",
+    "count": 20,
+    "deposit_won": null,
+    "name": "서울특별시 강동구",
+    "rent_won": null,
+    "sido": "서울",
+    "sidoFull": "서울특별시",
+    "sigungu": "강동구"
    },
    {
     "address": "",
