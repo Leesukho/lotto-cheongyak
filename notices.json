@@ -102,6 +102,51 @@
   ]
  },
  {
+  "address": "부산광역시 남구 문현동 334번지 일원",
+  "agency": "문현마루지역주택조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-22",
+   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-28",
+   "winner": "2026-12-31"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-23T01:00",
+  "hash": "8cb956797bcef183",
+  "id": "AH_2026910325_2026910325",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910325&pblancNo=2026910325&atchmnflSeqNo=2068993&atchmnflSn=3"
+  },
+  "maxGapManwon": -19800,
+  "rawHash": "7eef18c1467182ab",
+  "sido": "부산",
+  "sidoFull": "부산광역시",
+  "sigungu": "남구",
+  "source": "applyhome",
+  "status": "",
+  "title": "더샵 트리센트(조합원 자격상실 세대분)",
+  "totalUnits": 2,
+  "units": [
+   {
+    "area_m2": 84.4817,
+    "count_general": 2,
+    "count_special": 0,
+    "gap_manwon": -19800,
+    "market_basis": "문현동 신축 유사평형",
+    "market_count": 49,
+    "market_manwon": 62500,
+    "name": "084.4817 ",
+    "price_manwon": 82300
+   }
+  ]
+ },
+ {
   "address": "부산광역시 동구 초량3동 659번지 일원",
   "agency": "초량3구역주택재개발정비사업조합",
   "category": "무순위",
