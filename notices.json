@@ -1,5 +1,95 @@
 [
  {
+  "address": "부산광역시 동구 초량3동 659번지 일원",
+  "agency": "초량3구역주택재개발정비사업조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-21",
+   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-28",
+   "winner": "2026-12-31"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-22T14:40",
+  "hash": "033e4833d9625d55",
+  "id": "AH_2026910330_2026910330",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910330&pblancNo=2026910330&atchmnflSeqNo=2066038&atchmnflSn=1"
+  },
+  "maxGapManwon": -11320,
+  "rawHash": "2ff75bbe81e0876a",
+  "sido": "부산",
+  "sidoFull": "부산광역시",
+  "sigungu": "동구",
+  "source": "applyhome",
+  "status": "",
+  "title": "호반써밋 초량",
+  "totalUnits": 45,
+  "units": [
+   {
+    "area_m2": 59.9445,
+    "count_general": 45,
+    "count_special": 0,
+    "gap_manwon": -11320,
+    "market_basis": "동구 신축 유사평형",
+    "market_count": 29,
+    "market_manwon": 45000,
+    "name": "059.9445A",
+    "price_manwon": 56320
+   }
+  ]
+ },
+ {
+  "address": "경기도 안산시 상록구 성포동 586번지 일원",
+  "agency": "우리자산신탁 주식회사",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-21",
+   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-28",
+   "winner": "2027-01-04"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-22T14:40",
+  "hash": "fd371727c8342692",
+  "id": "AH_2026910326_2026910326",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910326&pblancNo=2026910326&atchmnflSeqNo=2068000&atchmnflSn=2"
+  },
+  "maxGapManwon": -32500,
+  "rawHash": "ddb6b4b8f4eeb4d7",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "안산시",
+  "source": "applyhome",
+  "status": "",
+  "title": "아르뮤제자이",
+  "totalUnits": 156,
+  "units": [
+   {
+    "area_m2": 84.8861,
+    "count_general": 156,
+    "count_special": 0,
+    "gap_manwon": -32500,
+    "market_basis": "성포동 신축 유사평형",
+    "market_count": 11,
+    "market_manwon": 78000,
+    "name": "084.8861A",
+    "price_manwon": 110500
+   }
+  ]
+ },
+ {
   "address": "충청북도 충주시 창현로 1336 ",
   "agency": "LH",
   "category": "국민임대",
