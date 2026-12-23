@@ -316,6 +316,119 @@
   ]
  },
  {
+  "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+  "agency": "교보자산신탁(주)",
+  "category": "불법행위 재공급",
+  "dates": {
+   "announce": "2026-12-23",
+   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-28",
+   "winner": "2027-01-04"
+  },
+  "eligibility": {
+   "summary": [
+    "계약취소주택: 해당 시·군 거주 무주택세대주(일반분) · 청약통장 불필요 · 재당첨제한은 원 주택 기준",
+    "⚠️ 특별공급 전용 1세대: 원 특별공급(신혼부부·생애최초·다자녀·신생아 등) 자격 필요"
+   ]
+  },
+  "firstSeen": "2026-12-24T01:00",
+  "hash": "de8362d3256cb79f",
+  "id": "AH_2026930052_2026930052",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930052&pblancNo=2026930052&atchmnflSeqNo=2050286&atchmnflSn=4"
+  },
+  "maxGapManwon": 25320,
+  "rawHash": "7647d7d094929582",
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sigungu": "평택시",
+  "source": "applyhome",
+  "status": "",
+  "title": "평택지제역자이",
+  "totalUnits": 1,
+  "units": [
+   {
+    "area_m2": 84.9807,
+    "count_general": 0,
+    "count_special": 1,
+    "gap_manwon": 25320,
+    "market_basis": "동일단지",
+    "market_count": 25,
+    "market_manwon": 74000,
+    "name": "084.9807B",
+    "price_manwon": 48680
+   }
+  ]
+ },
+ {
+  "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+  "agency": "우리자산신탁 주식회사",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-23",
+   "applyEnd": "2026-12-28",
+   "applyStart": "2026-12-28",
+   "winner": "2027-01-04"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-24T01:00",
+  "hash": "9004ba895f4f1505",
+  "id": "AH_2026910327_2026910327",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910327&pblancNo=2026910327&atchmnflSeqNo=2070004&atchmnflSn=2"
+  },
+  "maxGapManwon": 8500,
+  "rawHash": "405d3a4ec84c8aa5",
+  "sido": "서울",
+  "sidoFull": "서울특별시",
+  "sigungu": "영등포구",
+  "source": "applyhome",
+  "status": "",
+  "title": "해링턴 플레이스 문래",
+  "totalUnits": 128,
+  "units": [
+   {
+    "area_m2": 84.9409,
+    "count_general": 56,
+    "count_special": 0,
+    "gap_manwon": 3300,
+    "market_basis": "영등포구 신축 유사평형",
+    "market_count": 65,
+    "market_manwon": 186000,
+    "name": "084.9409A",
+    "price_manwon": 182700
+   },
+   {
+    "area_m2": 84.9708,
+    "count_general": 33,
+    "count_special": 0,
+    "gap_manwon": 7500,
+    "market_basis": "영등포구 신축 유사평형",
+    "market_count": 65,
+    "market_manwon": 186000,
+    "name": "084.9708B",
+    "price_manwon": 178500
+   },
+   {
+    "area_m2": 84.9894,
+    "count_general": 39,
+    "count_special": 0,
+    "gap_manwon": 8500,
+    "market_basis": "영등포구 신축 유사평형",
+    "market_count": 65,
+    "market_manwon": 186000,
+    "name": "084.9894C",
+    "price_manwon": 177500
+   }
+  ]
+ },
+ {
   "address": "서울특별시 노원구 공릉로51길 20 ",
   "agency": "LH",
   "category": "행복주택",
