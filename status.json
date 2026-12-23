@@ -1,17 +1,17 @@
 {
- "lastPublished": "2026-12-23T23:40:28",
- "lastRun": "2026-12-23T23:40:28",
+ "lastPublished": "2026-12-24T00:00:41",
+ "lastRun": "2026-12-24T00:00:41",
  "newNotices": 0,
- "noticeCount": 240,
+ "noticeCount": 236,
  "sources": {
   "applyhome": {
-   "count": 100,
+   "count": 0,
    "new": 0,
    "ok": true,
-   "skipped": false
+   "skipped": true
   },
   "myhome": {
-   "count": 58,
+   "count": 44,
    "new": 0,
    "ok": true,
    "skipped": false
