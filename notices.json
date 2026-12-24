@@ -536,6 +536,63 @@
   ]
  },
  {
+  "address": "서울특별시 동작구 신대방동 377-1",
+  "agency": "대신자산신탁 주식회사",
+  "category": "불법행위 재공급",
+  "dates": {
+   "announce": "2026-12-24",
+   "applyEnd": "2026-12-30",
+   "applyStart": "2026-12-29",
+   "winner": "2027-01-05"
+  },
+  "eligibility": {
+   "summary": [
+    "계약취소주택: 해당 시·군 거주 무주택세대주(일반분) · 청약통장 불필요 · 재당첨제한은 원 주택 기준",
+    "일반 1세대 + 특별 1세대 (특별공급은 원 특공 유형 자격 필요)"
+   ]
+  },
+  "firstSeen": "2026-12-25T01:00",
+  "hash": "5b7a4bf7a753f1bb",
+  "id": "AH_2026930054_2026930054",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930054&pblancNo=2026930054&atchmnflSeqNo=2070041&atchmnflSn=4"
+  },
+  "maxGapManwon": 1251,
+  "rawHash": "40c78a25fdb45a4b",
+  "sido": "서울",
+  "sidoFull": "서울특별시",
+  "sigungu": "동작구",
+  "source": "applyhome",
+  "status": "",
+  "title": "동작 보라매역 프리센트",
+  "totalUnits": 2,
+  "units": [
+   {
+    "area_m2": 42.76,
+    "count_general": 1,
+    "count_special": 0,
+    "gap_manwon": 1251,
+    "market_basis": "동일단지",
+    "market_count": 8,
+    "market_manwon": 67351,
+    "name": "042.7600C",
+    "price_manwon": 66100
+   },
+   {
+    "area_m2": 43.211,
+    "count_general": 0,
+    "count_special": 1,
+    "gap_manwon": -1349,
+    "market_basis": "동일단지",
+    "market_count": 8,
+    "market_manwon": 67351,
+    "name": "043.2110D",
+    "price_manwon": 68700
+   }
+  ]
+ },
+ {
   "address": "",
   "agency": "LH",
   "category": "매입·전세임대",
