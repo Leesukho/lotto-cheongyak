@@ -9667,98 +9667,6 @@
   ]
  },
  {
-  "address": "충청북도 청주시 서원구 성봉로 88 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-26",
-   "winner": "2027-03-25"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-16T14:20",
-  "hash": "f33b81546e5d7063",
-  "id": "MH_공공임대_21543",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21543&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021037&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "충북",
-  "sidoFull": "충청북도",
-  "sidos": [
-   "충북"
-  ],
-  "sigungu": "청주시 서원구",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "청주성화1 국민임대주택 예비입주자 모집공고[2026.11.16]",
-  "totalUnits": 70,
-  "units": [
-   {
-    "address": "충청북도 청주시 서원구 성봉로 88 ",
-    "count": 70,
-    "deposit_won": 25434000,
-    "name": "청주성화1",
-    "rent_won": 179680,
-    "sido": "충북",
-    "sidoFull": "충청북도",
-    "sigungu": "청주시 서원구"
-   }
-  ]
- },
- {
-  "address": "충청북도 괴산군 괴산읍 남산1길 25 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-26",
-   "winner": "2027-03-25"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-16T14:20",
-  "hash": "893662bf0548ddc5",
-  "id": "MH_공공임대_21542",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21542&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021059&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "충북",
-  "sidoFull": "충청북도",
-  "sidos": [
-   "충북"
-  ],
-  "sigungu": "괴산군",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "괴산군지역 국민임대주택 예비입주자 모집 공고[2026.11.16]",
-  "totalUnits": 15,
-  "units": [
-   {
-    "address": "충청북도 괴산군 괴산읍 남산1길 25 ",
-    "count": 15,
-    "deposit_won": 19924000,
-    "name": "괴산동부",
-    "rent_won": 167820,
-    "sido": "충북",
-    "sidoFull": "충청북도",
-    "sigungu": "괴산군"
-   }
-  ]
- },
- {
   "address": "경상남도 통영시 광도면 벽방2길 76 ",
   "agency": "LH",
   "category": "국민임대",
@@ -10167,52 +10075,6 @@
   ]
  },
  {
-  "address": "경상남도 창원시 진해구 웅동로 150 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-26",
-   "winner": "2027-03-19"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-16T15:10",
-  "hash": "a1033fecb4cba90f",
-  "id": "MH_공공임대_21554",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21554&houseSn=2",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021095&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "경남",
-  "sidoFull": "경상남도",
-  "sidos": [
-   "경남"
-  ],
-  "sigungu": "창원시 진해구",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "창원시 지역 진해청안해오름 국민임대주택 예비입주자 모집 공고(26.11.16.)",
-  "totalUnits": 50,
-  "units": [
-   {
-    "address": "경상남도 창원시 진해구 웅동로 150 ",
-    "count": 50,
-    "deposit_won": 22664000,
-    "name": "진해청안해오름",
-    "rent_won": 167990,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "창원시 진해구"
-   }
-  ]
- },
- {
   "address": "경상남도 거제시 장평2로 36 ",
   "agency": "LH",
   "category": "국민임대",
@@ -10255,52 +10117,6 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": "거제시"
-   }
-  ]
- },
- {
-  "address": "경상남도 창원시 진해구 웅동로51번길 24-3 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-26",
-   "winner": "2027-03-19"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-16T15:10",
-  "hash": "ecc5232a031e82fc",
-  "id": "MH_공공임대_21552",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21552&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021095&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "경남",
-  "sidoFull": "경상남도",
-  "sidos": [
-   "경남"
-  ],
-  "sigungu": "창원시 진해구",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "창원시 지역 진해청안그린빌 국민임대주택 예비입주자 모집 공고(26.11.16.)",
-  "totalUnits": 30,
-  "units": [
-   {
-    "address": "경상남도 창원시 진해구 웅동로51번길 24-3 ",
-    "count": 30,
-    "deposit_won": 16664000,
-    "name": "진해청안그린빌",
-    "rent_won": 182640,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "창원시 진해구"
    }
   ]
  },
@@ -10361,52 +10177,6 @@
   ]
  },
  {
-  "address": "경상남도 양산시 상북면 양산대로 1360 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-26",
-   "winner": "2027-03-12"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-16T15:30",
-  "hash": "c0a19e5f560a3282",
-  "id": "MH_공공임대_21555",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21555&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021088&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "경남",
-  "sidoFull": "경상남도",
-  "sidos": [
-   "경남"
-  ],
-  "sigungu": "양산시",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "[양산시지역]양산대석휴먼시아 국민임대주택 예비입주자 모집",
-  "totalUnits": 60,
-  "units": [
-   {
-    "address": "경상남도 양산시 상북면 양산대로 1360 ",
-    "count": 60,
-    "deposit_won": 12471000,
-    "name": "양산대석",
-    "rent_won": 104740,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "양산시"
-   }
-  ]
- },
- {
   "address": "충청남도 천안시 동남구 병천면 충절로 1638 ",
   "agency": "LH",
   "category": "국민임대",
@@ -10449,72 +10219,6 @@
     "sido": "충남",
     "sidoFull": "충청남도",
     "sigungu": "천안시 동남구"
-   }
-  ]
- },
- {
-  "address": "전남광주통합특별시 장성군 장성읍 문화로 21-34 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-25",
-   "winner": "2027-03-25"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-16T15:40",
-  "hash": "1dcef1139bc81373",
-  "id": "MH_공공임대_21557",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21557&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021071&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "전남",
-  "sidoFull": "전남광주통합특별시",
-  "sidos": [
-   "전남"
-  ],
-  "sigungu": "장성군",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "장성군 국민임대주택 예비입주자 모집(2026.11.16.공고)",
-  "totalUnits": 41,
-  "units": [
-   {
-    "address": "전남광주통합특별시 장성군 장성읍 문화로 21-34 ",
-    "count": 20,
-    "deposit_won": 10891000,
-    "name": "장성영천2",
-    "rent_won": 85750,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "장성군"
-   },
-   {
-    "address": "전남광주통합특별시 장성군 삼계면 영장로 1589 ",
-    "count": 7,
-    "deposit_won": 21329000,
-    "name": "장성삼계",
-    "rent_won": 235740,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "장성군"
-   },
-   {
-    "address": "전남광주통합특별시 장성군 장성읍 수산3길 7 ",
-    "count": 14,
-    "deposit_won": 7187000,
-    "name": "장성수산",
-    "rent_won": 138230,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "장성군"
    }
   ]
  },
@@ -11037,98 +10741,6 @@
   ]
  },
  {
-  "address": "경기도 파주시 교하로 50 ",
-  "agency": "LH",
-  "category": "5·10년 공공임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-25",
-   "winner": "2026-11-30"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-17T09:50",
-  "hash": "2581ed61b6918592",
-  "id": "MH_공공임대_21568",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21568&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "경기",
-  "sidoFull": "경기도",
-  "sidos": [
-   "경기"
-  ],
-  "sigungu": "파주시",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)",
-  "totalUnits": 110,
-  "units": [
-   {
-    "address": "경기도 파주시 교하로 50 ",
-    "count": 110,
-    "deposit_won": 62140000,
-    "name": "파주운정 A20BL",
-    "rent_won": 355090,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "파주시"
-   }
-  ]
- },
- {
-  "address": "경기도 파주시 가람로 109 ",
-  "agency": "LH",
-  "category": "5·10년 공공임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-25",
-   "winner": "2026-11-30"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-17T09:50",
-  "hash": "ceb2d7ebf5d78f56",
-  "id": "MH_공공임대_21567",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21567&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "경기",
-  "sidoFull": "경기도",
-  "sidos": [
-   "경기"
-  ],
-  "sigungu": "파주시",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)",
-  "totalUnits": 58,
-  "units": [
-   {
-    "address": "경기도 파주시 가람로 109 ",
-    "count": 58,
-    "deposit_won": 52352000,
-    "name": "파주운정 A4BL",
-    "rent_won": 507330,
-    "sido": "경기",
-    "sidoFull": "경기도",
-    "sigungu": "파주시"
-   }
-  ]
- },
- {
   "address": "전북특별자치도 고창군 고수면 고수로 15 ",
   "agency": "LH",
   "category": "국민임대",
@@ -11423,52 +11035,6 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": "김해시"
-   }
-  ]
- },
- {
-  "address": "전북특별자치도 장수군 장수읍 관두길 16 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-24",
-   "winner": "2027-03-25"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-17T10:50",
-  "hash": "5c4749460dad1e4f",
-  "id": "MH_공공임대_21571",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21571&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021061&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "전북",
-  "sidoFull": "전북특별자치도",
-  "sidos": [
-   "전북"
-  ],
-  "sigungu": "장수군",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "장수북동 국민임대주택 예비입주자 모집",
-  "totalUnits": 100,
-  "units": [
-   {
-    "address": "전북특별자치도 장수군 장수읍 관두길 16 ",
-    "count": 100,
-    "deposit_won": 11825000,
-    "name": "장수북동",
-    "rent_won": 82480,
-    "sido": "전북",
-    "sidoFull": "전북특별자치도",
-    "sigungu": "장수군"
    }
   ]
  },
@@ -11981,72 +11547,6 @@
     "sido": "부산",
     "sidoFull": "부산광역시",
     "sigungu": "기장군"
-   }
-  ]
- },
- {
-  "address": "전남광주통합특별시 순천시 고지1길 57 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-16",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-25",
-   "winner": "2027-04-09"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-17T11:40",
-  "hash": "c3c293336ce76421",
-  "id": "MH_공공임대_21580",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21580&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021064&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "전남",
-  "sidoFull": "전남광주통합특별시",
-  "sidos": [
-   "전남"
-  ],
-  "sigungu": "순천시",
-  "source": "myhome_rent",
-  "status": "정정공고",
-  "title": "순천시 국민임대주택 예비입주자 모집",
-  "totalUnits": 130,
-  "units": [
-   {
-    "address": "전남광주통합특별시 순천시 고지1길 57 ",
-    "count": 80,
-    "deposit_won": 16339000,
-    "name": "순천가곡",
-    "rent_won": 108910,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "순천시"
-   },
-   {
-    "address": "전남광주통합특별시 순천시 가곡길 257-15 ",
-    "count": 20,
-    "deposit_won": 18324000,
-    "name": "순천아이탑빌",
-    "rent_won": 103740,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "순천시"
-   },
-   {
-    "address": "전남광주통합특별시 순천시 석현북길 40 ",
-    "count": 30,
-    "deposit_won": 5334000,
-    "name": "순천향림세미텔",
-    "rent_won": 43080,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "순천시"
    }
   ]
  },
@@ -12753,52 +12253,6 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": "밀양시"
-   }
-  ]
- },
- {
-  "address": "대전광역시 중구 보문산로161번길 55 ",
-  "agency": "LH",
-  "category": "5·10년 공공임대",
-  "dates": {
-   "announce": "2026-11-12",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-26",
-   "winner": "2027-02-04"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-12T16:20",
-  "hash": "193e416578f21840",
-  "id": "MH_공공임대_21530",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21530&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021012&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "대전",
-  "sidoFull": "대전광역시",
-  "sidos": [
-   "대전"
-  ],
-  "sigungu": "중구",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
-  "totalUnits": 130,
-  "units": [
-   {
-    "address": "대전광역시 중구 보문산로161번길 55 ",
-    "count": 130,
-    "deposit_won": 14461000,
-    "name": "대전문화1",
-    "rent_won": 195130,
-    "sido": "대전",
-    "sidoFull": "대전광역시",
-    "sigungu": "중구"
    }
   ]
  },
@@ -13512,52 +12966,6 @@
   ]
  },
  {
-  "address": "전북특별자치도 익산시 목천로 30-14 ",
-  "agency": "LH",
-  "category": "국민임대",
-  "dates": {
-   "announce": "2026-11-04",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-25",
-   "winner": "2027-01-21"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-04T22:50",
-  "hash": "3258a129196c4b00",
-  "id": "MH_공공임대_21498",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21498&houseSn=1",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021017&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-  },
-  "maxGapManwon": null,
-  "sido": "전북",
-  "sidoFull": "전북특별자치도",
-  "sidos": [
-   "전북"
-  ],
-  "sigungu": "익산시",
-  "source": "myhome_rent",
-  "status": "일반공고",
-  "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
-  "totalUnits": 170,
-  "units": [
-   {
-    "address": "전북특별자치도 익산시 목천로 30-14 ",
-    "count": 170,
-    "deposit_won": 4076000,
-    "name": "익산한스빌",
-    "rent_won": 72820,
-    "sido": "전북",
-    "sidoFull": "전북특별자치도",
-    "sigungu": "익산시"
-   }
-  ]
- },
- {
   "address": "경상북도 포항시 남구 동해면 블루동로2길 25 ",
   "agency": "LH",
   "category": "행복주택",
@@ -13600,92 +13008,6 @@
     "sido": "경북",
     "sidoFull": "경상북도",
     "sigungu": "포항시 남구"
-   }
-  ]
- },
- {
-  "address": "충청남도 아산시 순천향로 602 ",
-  "agency": "LH",
-  "category": "공공분양",
-  "dates": {
-   "announce": "2026-10-26",
-   "applyEnd": "2026-11-26",
-   "applyStart": "2026-11-24",
-   "winner": "2026-11-26"
-  },
-  "eligibility": {
-   "summary": [
-    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
-   ]
-  },
-  "firstSeen": "2026-11-03T22:50",
-  "hash": "d9d1690fea2c937f",
-  "id": "MH_공공분양_1495",
-  "links": {
-   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1495&houseSn=2",
-   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020961&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027"
-  },
-  "maxGapManwon": null,
-  "sido": "충남",
-  "sidoFull": "충청남도",
-  "sidos": [
-   "충남"
-  ],
-  "sigungu": "아산시",
-  "source": "myhome_sale",
-  "status": "일반공고",
-  "title": "충남권(아산시, 보령시, 천안시, 공주시) 미분양매입 일반매각 잔여세대 선착순 동·호 지정 공고",
-  "totalUnits": 134,
-  "units": [
-   {
-    "address": "충청남도 아산시 순천향로 602 ",
-    "count": 69,
-    "deposit_won": null,
-    "name": "아산 엘크루",
-    "rent_won": null,
-    "sido": "충남",
-    "sidoFull": "충청남도",
-    "sigungu": "아산시"
-   },
-   {
-    "address": "충청남도 아산시 신창면 행목로 217 ",
-    "count": 49,
-    "deposit_won": null,
-    "name": "아산 친오애",
-    "rent_won": null,
-    "sido": "충남",
-    "sidoFull": "충청남도",
-    "sigungu": "아산시"
-   },
-   {
-    "address": "충청남도 천안시 동남구 중앙로 265-31 ",
-    "count": 5,
-    "deposit_won": null,
-    "name": "천안 청광플러스원",
-    "rent_won": null,
-    "sido": "충남",
-    "sidoFull": "충청남도",
-    "sigungu": "천안시 동남구"
-   },
-   {
-    "address": "충청남도 보령시 지장골길 160 ",
-    "count": 8,
-    "deposit_won": null,
-    "name": "보령 부경파크빌",
-    "rent_won": null,
-    "sido": "충남",
-    "sidoFull": "충청남도",
-    "sigungu": "보령시"
-   },
-   {
-    "address": "충청남도 공주시 원댕이길 8-8 ",
-    "count": 3,
-    "deposit_won": null,
-    "name": "공주 영우마을2차",
-    "rent_won": null,
-    "sido": "충남",
-    "sidoFull": "충청남도",
-    "sigungu": "공주시"
    }
   ]
  },
