@@ -102,6 +102,96 @@
   ]
  },
  {
+  "address": "경상북도 구미시 도량동 산40-4번지 일원",
+  "agency": "지엠파크 주식회사",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-28",
+   "applyEnd": "2027-01-04",
+   "applyStart": "2027-01-04",
+   "winner": "2027-01-07"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-29T01:00",
+  "hash": "151d4b054d855269",
+  "id": "AH_2026910329_2026910329",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910329&pblancNo=2026910329&atchmnflSeqNo=2065005&atchmnflSn=2"
+  },
+  "maxGapManwon": null,
+  "rawHash": "be8f53c2dc411061",
+  "sido": "경북",
+  "sidoFull": "경상북도",
+  "sigungu": "구미시",
+  "source": "applyhome",
+  "status": "",
+  "title": "구미 파크원 데시앙",
+  "totalUnits": 217,
+  "units": [
+   {
+    "area_m2": 98.9841,
+    "count_general": 217,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "098.9841A",
+    "price_manwon": 59800
+   }
+  ]
+ },
+ {
+  "address": "서울특별시 중구 황학동 1756번지 일원",
+  "agency": "황학동청계지역주택조합",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-28",
+   "applyEnd": "2027-01-05",
+   "applyStart": "2027-01-04",
+   "winner": "2027-01-08"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-29T01:00",
+  "hash": "796a4fccc86969f3",
+  "id": "AH_2026910322_2026910322",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4"
+  },
+  "maxGapManwon": null,
+  "rawHash": "a58946194ebfb456",
+  "sido": "서울",
+  "sidoFull": "서울특별시",
+  "sigungu": "중구",
+  "source": "applyhome",
+  "status": "",
+  "title": "청계 노르웨이숲(15차)",
+  "totalUnits": 10,
+  "units": [
+   {
+    "area_m2": 39.695,
+    "count_general": 10,
+    "count_special": 0,
+    "gap_manwon": null,
+    "market_basis": null,
+    "market_count": null,
+    "market_manwon": null,
+    "name": "039.6950 ",
+    "price_manwon": 74826
+   }
+  ]
+ },
+ {
   "address": "",
   "agency": "LH",
   "category": "매입·전세임대",
