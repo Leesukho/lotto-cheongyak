@@ -3,12 +3,12 @@
   "busan": 362,
   "chungbuk": 516,
   "chungnam": 715,
-  "daegu": 287,
+  "daegu": 286,
   "daejeon": 133,
   "gangwon": 535,
   "gwangju": 995,
   "gyeongbuk": 727,
-  "gyeonggi": 1270,
+  "gyeonggi": 1269,
   "gyeongnam": 657,
   "incheon": 353,
   "jeju": 168,
@@ -16,10 +16,10 @@
   "jeonnam": 1003,
   "national": 1603,
   "sejong": 73,
-  "seoul": 1109,
+  "seoul": 1108,
   "ulsan": 214
  },
  "schema": 2,
- "total": 10398,
- "updated": "2026-12-29T00:50:27"
+ "total": 10395,
+ "updated": "2026-12-29T21:00:35"
 }
