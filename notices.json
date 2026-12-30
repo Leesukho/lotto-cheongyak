@@ -1,5 +1,51 @@
 [
  {
+  "address": "",
+  "agency": "LH",
+  "category": "매입·전세임대",
+  "dates": {
+   "announce": "2026-12-30",
+   "applyEnd": "2027-01-15",
+   "applyStart": "2027-01-11",
+   "winner": "2027-03-26"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-30T14:20",
+  "hash": "bc1aca2a78ec530e",
+  "id": "MH_공공임대_21712",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21712",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021253&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  "maxGapManwon": null,
+  "sido": "경남",
+  "sidoFull": "경상남도",
+  "sidos": [
+   "경남"
+  ],
+  "sigungu": "함양군",
+  "source": "myhome_rent",
+  "status": "일반공고",
+  "title": "경남 함양군 서하면 다자녀 매입임대주택 예비입주자 모집공고",
+  "totalUnits": 1,
+  "units": [
+   {
+    "address": "",
+    "count": 1,
+    "deposit_won": null,
+    "name": "경상남도 함양군",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "함양군"
+   }
+  ]
+ },
+ {
   "address": "경기도 파주시 문산읍 방촌로 1660 ",
   "agency": "LH",
   "category": "5·10년 공공임대",
@@ -253,7 +299,7 @@
    ]
   },
   "firstSeen": "2026-12-24T13:10",
-  "hash": "b008cee84140398b",
+  "hash": "8bf58c628acd4672",
   "id": "MH_공공임대_21701",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21701",
@@ -283,16 +329,6 @@
    },
    {
     "address": "",
-    "count": 14,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 북구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "북구"
-   },
-   {
-    "address": "",
     "count": 8,
     "deposit_won": null,
     "name": "전남광주통합특별시 남구",
@@ -303,33 +339,13 @@
    },
    {
     "address": "",
-    "count": 3,
+    "count": 22,
     "deposit_won": null,
-    "name": "전남광주통합특별시 목포시",
+    "name": "전남광주통합특별시 나주시",
     "rent_won": null,
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
-    "sigungu": "목포시"
-   },
-   {
-    "address": "",
-    "count": 10,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 동구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "동구"
-   },
-   {
-    "address": "",
-    "count": 6,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 광산구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "광산구"
+    "sigungu": "나주시"
    },
    {
     "address": "",
@@ -343,13 +359,43 @@
    },
    {
     "address": "",
-    "count": 22,
+    "count": 6,
     "deposit_won": null,
-    "name": "전남광주통합특별시 나주시",
+    "name": "전남광주통합특별시 광산구",
     "rent_won": null,
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
-    "sigungu": "나주시"
+    "sigungu": "광산구"
+   },
+   {
+    "address": "",
+    "count": 14,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 북구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "북구"
+   },
+   {
+    "address": "",
+    "count": 10,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 동구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "동구"
+   },
+   {
+    "address": "",
+    "count": 3,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 목포시",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "목포시"
    }
   ]
  },
@@ -369,7 +415,7 @@
    ]
   },
   "firstSeen": "2026-12-24T13:20",
-  "hash": "432f041d07d65854",
+  "hash": "a280b40413b681fc",
   "id": "MH_공공임대_21702",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21702",
@@ -381,22 +427,12 @@
   "sidos": [
    "전남"
   ],
-  "sigungu": "여수시",
+  "sigungu": "서구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[광주전남지역본부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
   "totalUnits": 87,
   "units": [
-   {
-    "address": "",
-    "count": 27,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 여수시",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "여수시"
-   },
    {
     "address": "",
     "count": 5,
@@ -409,13 +445,13 @@
    },
    {
     "address": "",
-    "count": 7,
+    "count": 27,
     "deposit_won": null,
-    "name": "전남광주통합특별시 북구",
+    "name": "전남광주통합특별시 여수시",
     "rent_won": null,
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
-    "sigungu": "북구"
+    "sigungu": "여수시"
    },
    {
     "address": "",
@@ -456,6 +492,16 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "광산구"
+   },
+   {
+    "address": "",
+    "count": 7,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 북구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "북구"
    }
   ]
  },
@@ -475,7 +521,7 @@
    ]
   },
   "firstSeen": "2026-12-24T13:30",
-  "hash": "a376c466573c0a76",
+  "hash": "79b18e902f0e5f10",
   "id": "MH_공공임대_21704",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21704",
@@ -502,6 +548,16 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "서구"
+   },
+   {
+    "address": "",
+    "count": 6,
+    "deposit_won": null,
+    "name": "전남광주통합특별시 남구",
+    "rent_won": null,
+    "sido": "전남",
+    "sidoFull": "전남광주통합특별시",
+    "sigungu": "남구"
    },
    {
     "address": "",
@@ -532,16 +588,6 @@
     "sido": "전남",
     "sidoFull": "전남광주통합특별시",
     "sigungu": "광산구"
-   },
-   {
-    "address": "",
-    "count": 6,
-    "deposit_won": null,
-    "name": "전남광주통합특별시 남구",
-    "rent_won": null,
-    "sido": "전남",
-    "sidoFull": "전남광주통합특별시",
-    "sigungu": "남구"
    }
   ]
  },
@@ -561,7 +607,7 @@
    ]
   },
   "firstSeen": "2026-12-24T17:10",
-  "hash": "69ec5cc587720e1b",
+  "hash": "6b9dec87efeecff5",
   "id": "MH_공공임대_21705",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21705",
@@ -573,12 +619,22 @@
   "sidos": [
    "전북"
   ],
-  "sigungu": "익산시",
+  "sigungu": "",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[전북지역본부]2026년 4차 청년매입임대주택 예비입주자 모집공고",
   "totalUnits": 55,
   "units": [
+   {
+    "address": "",
+    "count": 24,
+    "deposit_won": null,
+    "name": "전북특별자치도",
+    "rent_won": null,
+    "sido": "전북",
+    "sidoFull": "전북특별자치도",
+    "sigungu": ""
+   },
    {
     "address": "",
     "count": 19,
@@ -608,16 +664,6 @@
     "sido": "전북",
     "sidoFull": "전북특별자치도",
     "sigungu": "군산시"
-   },
-   {
-    "address": "",
-    "count": 24,
-    "deposit_won": null,
-    "name": "전북특별자치도",
-    "rent_won": null,
-    "sido": "전북",
-    "sidoFull": "전북특별자치도",
-    "sigungu": ""
    }
   ]
  },
@@ -637,7 +683,7 @@
    ]
   },
   "firstSeen": "2026-12-24T17:20",
-  "hash": "35bbaa41e3248e29",
+  "hash": "a44ffa5f52b99983",
   "id": "MH_공공임대_21707",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21707",
@@ -667,16 +713,6 @@
    },
    {
     "address": "",
-    "count": 6,
-    "deposit_won": null,
-    "name": "전북특별자치도",
-    "rent_won": null,
-    "sido": "전북",
-    "sidoFull": "전북특별자치도",
-    "sigungu": ""
-   },
-   {
-    "address": "",
     "count": 1,
     "deposit_won": null,
     "name": "전북특별자치도 익산시",
@@ -684,6 +720,16 @@
     "sido": "전북",
     "sidoFull": "전북특별자치도",
     "sigungu": "익산시"
+   },
+   {
+    "address": "",
+    "count": 6,
+    "deposit_won": null,
+    "name": "전북특별자치도",
+    "rent_won": null,
+    "sido": "전북",
+    "sidoFull": "전북특별자치도",
+    "sigungu": ""
    },
    {
     "address": "",
@@ -713,7 +759,7 @@
    ]
   },
   "firstSeen": "2026-12-24T17:20",
-  "hash": "e0fc0bde5347064f",
+  "hash": "4b6c7824fc719bde",
   "id": "MH_공공임대_21706",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21706",
@@ -725,32 +771,12 @@
   "sidos": [
    "전북"
   ],
-  "sigungu": "정읍시",
+  "sigungu": "남원시",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[전북지역본부]2026년 4차 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
   "totalUnits": 109,
   "units": [
-   {
-    "address": "",
-    "count": 31,
-    "deposit_won": null,
-    "name": "전북특별자치도 정읍시",
-    "rent_won": null,
-    "sido": "전북",
-    "sidoFull": "전북특별자치도",
-    "sigungu": "정읍시"
-   },
-   {
-    "address": "",
-    "count": 2,
-    "deposit_won": null,
-    "name": "전북특별자치도 김제시",
-    "rent_won": null,
-    "sido": "전북",
-    "sidoFull": "전북특별자치도",
-    "sigungu": "김제시"
-   },
    {
     "address": "",
     "count": 6,
@@ -763,6 +789,16 @@
    },
    {
     "address": "",
+    "count": 31,
+    "deposit_won": null,
+    "name": "전북특별자치도 정읍시",
+    "rent_won": null,
+    "sido": "전북",
+    "sidoFull": "전북특별자치도",
+    "sigungu": "정읍시"
+   },
+   {
+    "address": "",
     "count": 70,
     "deposit_won": null,
     "name": "전북특별자치도",
@@ -770,6 +806,16 @@
     "sido": "전북",
     "sidoFull": "전북특별자치도",
     "sigungu": ""
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "전북특별자치도 김제시",
+    "rent_won": null,
+    "sido": "전북",
+    "sidoFull": "전북특별자치도",
+    "sigungu": "김제시"
    }
   ]
  },
@@ -892,7 +938,7 @@
    ]
   },
   "firstSeen": "2026-12-23T13:40",
-  "hash": "26e7955a741db654",
+  "hash": "4b8bcb55adddb4a1",
   "id": "MH_공공임대_21696",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21696",
@@ -904,12 +950,22 @@
   "sidos": [
    "부산"
   ],
-  "sigungu": "해운대구",
+  "sigungu": "수영구",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[부산]청년매입임대주택 예비입주자 모집 공고",
   "totalUnits": 82,
   "units": [
+   {
+    "address": "",
+    "count": 16,
+    "deposit_won": null,
+    "name": "부산광역시 수영구",
+    "rent_won": null,
+    "sido": "부산",
+    "sidoFull": "부산광역시",
+    "sigungu": "수영구"
+   },
    {
     "address": "",
     "count": 6,
@@ -929,16 +985,6 @@
     "sido": "부산",
     "sidoFull": "부산광역시",
     "sigungu": "금정구"
-   },
-   {
-    "address": "",
-    "count": 16,
-    "deposit_won": null,
-    "name": "부산광역시 수영구",
-    "rent_won": null,
-    "sido": "부산",
-    "sidoFull": "부산광역시",
-    "sigungu": "수영구"
    }
   ]
  },
@@ -1875,7 +1921,7 @@
    ]
   },
   "firstSeen": "2026-12-17T13:10",
-  "hash": "2f8bf6e7e15c46cf",
+  "hash": "bb9476ec1efce128",
   "id": "MH_공공임대_21685",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21685",
@@ -1887,22 +1933,12 @@
   "sidos": [
    "경남"
   ],
-  "sigungu": "진주시",
+  "sigungu": "김해시",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
   "totalUnits": 44,
   "units": [
-   {
-    "address": "",
-    "count": 15,
-    "deposit_won": null,
-    "name": "경상남도 진주시",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "진주시"
-   },
    {
     "address": "",
     "count": 12,
@@ -1922,6 +1958,16 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": ""
+   },
+   {
+    "address": "",
+    "count": 15,
+    "deposit_won": null,
+    "name": "경상남도 진주시",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "진주시"
    }
   ]
  },
@@ -1941,7 +1987,7 @@
    ]
   },
   "firstSeen": "2026-12-17T13:10",
-  "hash": "a15218612032b95d",
+  "hash": "1e9b80b7b047a390",
   "id": "MH_공공임대_21684",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21684",
@@ -1953,7 +1999,7 @@
   "sidos": [
    "경남"
   ],
-  "sigungu": "진주시",
+  "sigungu": "김해시",
   "source": "myhome_rent",
   "status": "일반공고",
   "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
@@ -1961,23 +2007,13 @@
   "units": [
    {
     "address": "",
-    "count": 2,
+    "count": 50,
     "deposit_won": null,
-    "name": "경상남도 진주시",
+    "name": "경상남도 김해시",
     "rent_won": null,
     "sido": "경남",
     "sidoFull": "경상남도",
-    "sigungu": "진주시"
-   },
-   {
-    "address": "",
-    "count": 25,
-    "deposit_won": null,
-    "name": "경상남도",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": ""
+    "sigungu": "김해시"
    },
    {
     "address": "",
@@ -1991,6 +2027,26 @@
    },
    {
     "address": "",
+    "count": 25,
+    "deposit_won": null,
+    "name": "경상남도",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": ""
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "경상남도 진주시",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "진주시"
+   },
+   {
+    "address": "",
     "count": 5,
     "deposit_won": null,
     "name": "경상남도 사천시",
@@ -1998,16 +2054,6 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": "사천시"
-   },
-   {
-    "address": "",
-    "count": 50,
-    "deposit_won": null,
-    "name": "경상남도 김해시",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "김해시"
    }
   ]
  },
@@ -2184,7 +2230,7 @@
    ]
   },
   "firstSeen": "2026-12-21T16:10",
-  "hash": "7a25a1dfd5e80527",
+  "hash": "7e4b870f21f3462d",
   "id": "MH_공공임대_21691",
   "links": {
    "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21691",
@@ -2214,26 +2260,6 @@
    },
    {
     "address": "",
-    "count": 25,
-    "deposit_won": null,
-    "name": "경상남도",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": ""
-   },
-   {
-    "address": "",
-    "count": 2,
-    "deposit_won": null,
-    "name": "경상남도 진주시",
-    "rent_won": null,
-    "sido": "경남",
-    "sidoFull": "경상남도",
-    "sigungu": "진주시"
-   },
-   {
-    "address": "",
     "count": 5,
     "deposit_won": null,
     "name": "경상남도 양산시",
@@ -2244,6 +2270,16 @@
    },
    {
     "address": "",
+    "count": 25,
+    "deposit_won": null,
+    "name": "경상남도",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": ""
+   },
+   {
+    "address": "",
     "count": 5,
     "deposit_won": null,
     "name": "경상남도 사천시",
@@ -2251,6 +2287,16 @@
     "sido": "경남",
     "sidoFull": "경상남도",
     "sigungu": "사천시"
+   },
+   {
+    "address": "",
+    "count": 2,
+    "deposit_won": null,
+    "name": "경상남도 진주시",
+    "rent_won": null,
+    "sido": "경남",
+    "sidoFull": "경상남도",
+    "sigungu": "진주시"
    }
   ]
  },
