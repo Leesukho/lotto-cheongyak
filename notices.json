@@ -270,6 +270,52 @@
   ]
  },
  {
+  "address": "세종특별자치시 합강동 202 ",
+  "agency": "LH",
+  "category": "공공분양",
+  "dates": {
+   "announce": "2026-12-30",
+   "applyEnd": "2027-01-07",
+   "applyStart": "2027-01-06",
+   "winner": "2027-01-12"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-30T15:10",
+  "hash": "b7b78a884f51c403",
+  "id": "MH_공공분양_1541",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1541&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061227&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  "maxGapManwon": null,
+  "sido": "세종",
+  "sidoFull": "세종특별자치시",
+  "sidos": [
+   "세종"
+  ],
+  "sigungu": "",
+  "source": "myhome_sale",
+  "status": "일반공고",
+  "title": "행정중심복합도시 5-1L1BL 단지내 오피스텔 잔여호실 분양광고",
+  "totalUnits": 37,
+  "units": [
+   {
+    "address": "세종특별자치시 합강동 202 ",
+    "count": 37,
+    "deposit_won": null,
+    "name": "행정중심복합도시 5-1L1BL",
+    "rent_won": null,
+    "sido": "세종",
+    "sidoFull": "세종특별자치시",
+    "sigungu": ""
+   }
+  ]
+ },
+ {
   "address": "경기도 파주시 문산읍 방촌로 1660 ",
   "agency": "LH",
   "category": "5·10년 공공임대",
