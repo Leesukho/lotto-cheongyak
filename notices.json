@@ -362,6 +362,52 @@
   ]
  },
  {
+  "address": "경기도 고양시 덕양구 도내동 865 ",
+  "agency": "LH",
+  "category": "공공분양",
+  "dates": {
+   "announce": "2026-12-30",
+   "applyEnd": "2027-01-27",
+   "applyStart": "2027-01-25",
+   "winner": "2027-02-17"
+  },
+  "eligibility": {
+   "summary": [
+    "무주택 세대구성원 + 유형별 소득·자산 기준 (청년·신혼·고령자 등 계층별로 다름)"
+   ]
+  },
+  "firstSeen": "2026-12-30T15:50",
+  "hash": "eb2d9b648d1fafa0",
+  "id": "MH_공공분양_1543",
+  "links": {
+   "myhome": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1543&houseSn=1",
+   "pdf": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061244&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  "maxGapManwon": null,
+  "sido": "경기",
+  "sidoFull": "경기도",
+  "sidos": [
+   "경기"
+  ],
+  "sigungu": "고양시 덕양구",
+  "source": "myhome_sale",
+  "status": "일반공고",
+  "title": "고양창릉 S-2블록 공공분양주택 입주자모집공고",
+  "totalUnits": 773,
+  "units": [
+   {
+    "address": "경기도 고양시 덕양구 도내동 865 ",
+    "count": 773,
+    "deposit_won": null,
+    "name": "고양창릉지구 S-2블록",
+    "rent_won": null,
+    "sido": "경기",
+    "sidoFull": "경기도",
+    "sigungu": "고양시 덕양구"
+   }
+  ]
+ },
+ {
   "address": "경기도 파주시 문산읍 방촌로 1660 ",
   "agency": "LH",
   "category": "5·10년 공공임대",
