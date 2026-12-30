@@ -856,6 +856,73 @@
   ]
  },
  {
+  "address": "충청남도 천안시 서북구 부대동 354번지 일원",
+  "agency": "신한자산신탁 주식회사",
+  "category": "무순위",
+  "dates": {
+   "announce": "2026-12-30",
+   "applyEnd": "2027-01-04",
+   "applyStart": "2027-01-04",
+   "winner": "2027-01-07"
+  },
+  "eligibility": {
+   "summary": [
+    "성년 무주택세대구성원 · 청약통장 불필요 · 거주요건(시·도/광역권/전국)은 공고별 지정"
+   ]
+  },
+  "firstSeen": "2026-12-31T01:00",
+  "hash": "6af2e679e5eba253",
+  "id": "AH_2026910333_2026910333",
+  "links": {
+   "applyhome": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910333&pblancNo=2026910333",
+   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910333&pblancNo=2026910333&atchmnflSeqNo=2076999&atchmnflSn=5"
+  },
+  "maxGapManwon": -16910,
+  "rawHash": "7ab023674c4c7807",
+  "sido": "충남",
+  "sidoFull": "충청남도",
+  "sigungu": "천안시",
+  "source": "applyhome",
+  "status": "",
+  "title": "더샵 천안라크원",
+  "totalUnits": 458,
+  "units": [
+   {
+    "area_m2": 84.98,
+    "count_general": 181,
+    "count_special": 0,
+    "gap_manwon": -21870,
+    "market_basis": "부대동 신축 유사평형",
+    "market_count": 3,
+    "market_manwon": 46000,
+    "name": "084.9800A",
+    "price_manwon": 67870
+   },
+   {
+    "area_m2": 84.98,
+    "count_general": 149,
+    "count_special": 0,
+    "gap_manwon": -20180,
+    "market_basis": "부대동 신축 유사평형",
+    "market_count": 3,
+    "market_manwon": 46000,
+    "name": "084.9800B",
+    "price_manwon": 66180
+   },
+   {
+    "area_m2": 118.74,
+    "count_general": 128,
+    "count_special": 0,
+    "gap_manwon": -16910,
+    "market_basis": "서북구 신축 유사평형",
+    "market_count": 6,
+    "market_manwon": 76650,
+    "name": "118.7400 ",
+    "price_manwon": 93560
+   }
+  ]
+ },
+ {
   "address": "경기도 파주시 문산읍 방촌로 1660 ",
   "agency": "LH",
   "category": "5·10년 공공임대",
