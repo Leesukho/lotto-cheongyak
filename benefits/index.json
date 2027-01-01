@@ -1,25 +1,25 @@
 {
  "files": {
-  "busan": 356,
+  "busan": 357,
   "chungbuk": 514,
   "chungnam": 714,
   "daegu": 286,
   "daejeon": 133,
-  "gangwon": 532,
-  "gwangju": 986,
+  "gangwon": 533,
+  "gwangju": 985,
   "gyeongbuk": 725,
-  "gyeonggi": 1261,
-  "gyeongnam": 656,
-  "incheon": 351,
-  "jeju": 167,
+  "gyeonggi": 1266,
+  "gyeongnam": 655,
+  "incheon": 350,
+  "jeju": 168,
   "jeonbuk": 663,
-  "jeonnam": 993,
+  "jeonnam": 992,
   "national": 1602,
-  "sejong": 74,
-  "seoul": 1109,
+  "sejong": 75,
+  "seoul": 1108,
   "ulsan": 214
  },
  "schema": 2,
- "total": 10360,
- "updated": "2026-12-31T13:10:31"
+ "total": 10365,
+ "updated": "2027-01-01T09:20:27"
 }
